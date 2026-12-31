@@ -1,0 +1,17 @@
+{
+  "os": "Windows",
+  "python": "3.13.14",
+  "sha256": "ca516705f32a585a4ade9a3e352a2d6ae993c7d81ef2d90cbdd912fbd06f663c",
+  "verified": true,
+  "tests": {
+    "studio": {
+      "expected": 12,
+      "passed": true
+    },
+    "research": {
+      "expected": 9,
+      "passed": true
+    }
+  },
+  "passed": true
+}

@@ -10,7 +10,7 @@
 
 使用 Python 3.10 及以上版本，在仓库根目录运行 `python -B -X utf8 studio/server.py --open`，或在 Windows 双击[启动文件](启动AgentCore.cmd)。工作台独立运行，数据库保留在本机用户目录。首次可从样片演练进入，按顺序确认原则、锁定验收标准、记录最小试验，并用五题留出集复核。
 
-[工作台手册](工作台手册.md) · [应用源码](studio/) · [应用测试](studio/test_studio.py)
+[工作台手册](工作台手册.md) · [应用源码](studio/) · [应用测试](studio/test_studio.py) · [发布包复验](docs/verify-v0.2.0/)
 
 工作台与下方 CAC-E01 分开版本化。新增交互不改变首轮研究协议、题目和评测结果。
 
