@@ -1,0 +1,13 @@
+{
+  "start": "2026-12-31T08:06:53.756+08:00",
+  "end": "2026-12-31T08:15:13.372+08:00",
+  "host": "codex-cli 0.180.0",
+  "evidence": "Host probe counts immediately before and after this run. No skills installed in the isolated profile. Generic host instructions remain.",
+  "installed": 0,
+  "disabled_local_entries": 23,
+  "project_rules": false,
+  "listed_skill_paths": 0,
+  "project_signatures": 0,
+  "probe_unchanged": true,
+  "earlier_preflight": "An earlier invocation ended before any answer was archived. No data from it entered scoring. Unrecorded calls and cost are unknown."
+}

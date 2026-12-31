@@ -30,3 +30,15 @@ python -B replicate.py --out ../run-01 -- /absolute/path/to/adapter
 ## 评阅
 
 单独提供 blinded.json、masked_scores.json、题面和判据给评阅方。先保存证据冲突、硬约束、外部故障和分歧，再使用 evaluate.order() 按 blind 合并组别。该映射可重建，需由组织者控制何时揭盲。重复公开题用于复算和回归。验证迁移应另选封存的新题，避免让模型读到公开的答案和讨论。
+
+## 可选的 Codex CLI 适配器
+
+示例 [codex_adapter.py](../codex_adapter.py) 用已经完成身份验证的独立用户环境。请在隔离环境中验证实际技能条目为零、没有项目注入、工具和记忆，且已明确模型用量后再启动。不要把账户文件放入本仓库。适配器在没有隔离声明或发现配置时退出。声明由运行者负责，程序只能检查部分本地条件。版本变化应重新核对 CLI 参数。
+
+```powershell
+# 在专用环境中预先设置独立 CODEX_HOME 后使用
+$env:CAC_ISOLATED = "1"
+python -B replicate.py --out ../run-01 -- (Get-Command python).Source (Resolve-Path ./codex_adapter.py).Path
+```
+
+本示例在 115 秒处提前终止本地进程以给驱动程序留出退出时间，未知服务错误直接停机。原采集使用每阶段 120 秒，任何时限差异均须在复现报告中声明。示例适配器只用于重跑。离线核验无需登录或安装 CLI。

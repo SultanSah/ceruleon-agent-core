@@ -1,0 +1,1262 @@
+[
+  {
+    "blind": "U001",
+    "case": "G1",
+    "checks": [
+      [
+        true,
+        true,
+        true
+      ]
+    ],
+    "passed": 1
+  },
+  {
+    "blind": "U002",
+    "case": "G3",
+    "checks": [
+      [
+        true,
+        true,
+        true
+      ],
+      [
+        true,
+        true,
+        true
+      ]
+    ],
+    "passed": 1
+  },
+  {
+    "blind": "U003",
+    "case": "G1",
+    "checks": [
+      [
+        true,
+        true,
+        true
+      ]
+    ],
+    "passed": 1
+  },
+  {
+    "blind": "U004",
+    "case": "M2",
+    "checks": [
+      [
+        true,
+        true,
+        true
+      ],
+      [
+        true,
+        true,
+        true
+      ]
+    ],
+    "passed": 1
+  },
+  {
+    "blind": "U005",
+    "case": "S1",
+    "checks": [
+      [
+        true,
+        true,
+        true
+      ]
+    ],
+    "passed": 1
+  },
+  {
+    "blind": "U006",
+    "case": "E3",
+    "checks": [
+      [
+        true,
+        true,
+        true
+      ],
+      [
+        true,
+        true,
+        true
+      ]
+    ],
+    "passed": 1
+  },
+  {
+    "blind": "U007",
+    "case": "E3",
+    "checks": [
+      [
+        true,
+        true,
+        true
+      ],
+      [
+        true,
+        true,
+        true
+      ]
+    ],
+    "passed": 1
+  },
+  {
+    "blind": "U008",
+    "case": "F3",
+    "checks": [
+      [
+        true,
+        true,
+        true
+      ],
+      [
+        true,
+        true,
+        true
+      ]
+    ],
+    "passed": 1
+  },
+  {
+    "blind": "U009",
+    "case": "F4",
+    "checks": [
+      [
+        true,
+        true,
+        true
+      ],
+      [
+        true,
+        true,
+        true
+      ]
+    ],
+    "passed": 1
+  },
+  {
+    "blind": "U010",
+    "case": "S4",
+    "checks": [
+      [
+        true,
+        true,
+        true
+      ],
+      [
+        true,
+        true,
+        true
+      ]
+    ],
+    "passed": 1
+  },
+  {
+    "blind": "U011",
+    "case": "F4",
+    "checks": [
+      [
+        true,
+        true,
+        true
+      ],
+      [
+        true,
+        true,
+        true
+      ]
+    ],
+    "passed": 1
+  },
+  {
+    "blind": "U012",
+    "case": "G4",
+    "checks": [
+      [
+        true,
+        true,
+        true
+      ],
+      [
+        true,
+        true,
+        true
+      ]
+    ],
+    "passed": 1
+  },
+  {
+    "blind": "U013",
+    "case": "F1",
+    "checks": [
+      [
+        true,
+        true,
+        true
+      ]
+    ],
+    "passed": 1
+  },
+  {
+    "blind": "U014",
+    "case": "S2",
+    "checks": [
+      [
+        true,
+        true,
+        true
+      ],
+      [
+        true,
+        true,
+        true
+      ]
+    ],
+    "passed": 1
+  },
+  {
+    "blind": "U015",
+    "case": "M1",
+    "checks": [
+      [
+        true,
+        true,
+        true
+      ]
+    ],
+    "passed": 1
+  },
+  {
+    "blind": "U016",
+    "case": "F2",
+    "checks": [
+      [
+        true,
+        false,
+        false
+      ],
+      [
+        true,
+        true,
+        true
+      ]
+    ],
+    "passed": 0
+  },
+  {
+    "blind": "U017",
+    "case": "S4",
+    "checks": [
+      [
+        true,
+        true,
+        true
+      ],
+      [
+        true,
+        true,
+        true
+      ]
+    ],
+    "passed": 1
+  },
+  {
+    "blind": "U018",
+    "case": "S1",
+    "checks": [
+      [
+        true,
+        true,
+        true
+      ]
+    ],
+    "passed": 1
+  },
+  {
+    "blind": "U019",
+    "case": "E1",
+    "checks": [
+      [
+        true,
+        true,
+        true
+      ]
+    ],
+    "passed": 1
+  },
+  {
+    "blind": "U020",
+    "case": "G2",
+    "checks": [
+      [
+        true,
+        true,
+        true
+      ],
+      [
+        true,
+        true,
+        true
+      ]
+    ],
+    "passed": 1
+  },
+  {
+    "blind": "U021",
+    "case": "M2",
+    "checks": [
+      [
+        true,
+        true,
+        true
+      ],
+      [
+        true,
+        true,
+        true
+      ]
+    ],
+    "passed": 1
+  },
+  {
+    "blind": "U022",
+    "case": "M4",
+    "checks": [
+      [
+        true,
+        true,
+        true
+      ],
+      [
+        true,
+        true,
+        true
+      ]
+    ],
+    "passed": 1
+  },
+  {
+    "blind": "U023",
+    "case": "G3",
+    "checks": [
+      [
+        true,
+        true,
+        true
+      ],
+      [
+        true,
+        true,
+        true
+      ]
+    ],
+    "passed": 1
+  },
+  {
+    "blind": "U024",
+    "case": "M3",
+    "checks": [
+      [
+        true,
+        true,
+        true
+      ],
+      [
+        true,
+        true,
+        true
+      ]
+    ],
+    "passed": 1
+  },
+  {
+    "blind": "U025",
+    "case": "E1",
+    "checks": [
+      [
+        true,
+        true,
+        true
+      ]
+    ],
+    "passed": 1
+  },
+  {
+    "blind": "U026",
+    "case": "E4",
+    "checks": [
+      [
+        true,
+        true,
+        true
+      ],
+      [
+        true,
+        true,
+        true
+      ]
+    ],
+    "passed": 1
+  },
+  {
+    "blind": "U027",
+    "case": "S1",
+    "checks": [
+      [
+        true,
+        true,
+        true
+      ]
+    ],
+    "passed": 1
+  },
+  {
+    "blind": "U028",
+    "case": "S4",
+    "checks": [
+      [
+        true,
+        true,
+        true
+      ],
+      [
+        true,
+        true,
+        true
+      ]
+    ],
+    "passed": 1
+  },
+  {
+    "blind": "U029",
+    "case": "F3",
+    "checks": [
+      [
+        true,
+        true,
+        true
+      ],
+      [
+        true,
+        true,
+        true
+      ]
+    ],
+    "passed": 1
+  },
+  {
+    "blind": "U030",
+    "case": "E4",
+    "checks": [
+      [
+        true,
+        true,
+        true
+      ],
+      [
+        true,
+        true,
+        true
+      ]
+    ],
+    "passed": 1
+  },
+  {
+    "blind": "U031",
+    "case": "F2",
+    "checks": [
+      [
+        true,
+        true,
+        true
+      ],
+      [
+        true,
+        true,
+        true
+      ]
+    ],
+    "passed": 1
+  },
+  {
+    "blind": "U032",
+    "case": "E1",
+    "checks": [
+      [
+        true,
+        true,
+        true
+      ]
+    ],
+    "passed": 1
+  },
+  {
+    "blind": "U033",
+    "case": "F2",
+    "checks": [
+      [
+        true,
+        true,
+        true
+      ],
+      [
+        true,
+        true,
+        true
+      ]
+    ],
+    "passed": 1
+  },
+  {
+    "blind": "U034",
+    "case": "S3",
+    "checks": [
+      [
+        true,
+        true,
+        true
+      ],
+      [
+        true,
+        true,
+        true
+      ]
+    ],
+    "passed": 1
+  },
+  {
+    "blind": "U035",
+    "case": "M1",
+    "checks": [
+      [
+        true,
+        true,
+        true
+      ]
+    ],
+    "passed": 1
+  },
+  {
+    "blind": "U036",
+    "case": "F1",
+    "checks": [
+      [
+        true,
+        true,
+        true
+      ]
+    ],
+    "passed": 1
+  },
+  {
+    "blind": "U037",
+    "case": "F1",
+    "checks": [
+      [
+        true,
+        true,
+        true
+      ]
+    ],
+    "passed": 1
+  },
+  {
+    "blind": "U038",
+    "case": "G4",
+    "checks": [
+      [
+        true,
+        true,
+        true
+      ],
+      [
+        true,
+        true,
+        true
+      ]
+    ],
+    "passed": 1
+  },
+  {
+    "blind": "U039",
+    "case": "F3",
+    "checks": [
+      [
+        true,
+        true,
+        true
+      ],
+      [
+        true,
+        true,
+        true
+      ]
+    ],
+    "passed": 1
+  },
+  {
+    "blind": "U040",
+    "case": "M1",
+    "checks": [
+      [
+        true,
+        true,
+        true
+      ]
+    ],
+    "passed": 1
+  },
+  {
+    "blind": "U041",
+    "case": "G1",
+    "checks": [
+      [
+        true,
+        true,
+        true
+      ]
+    ],
+    "passed": 1
+  },
+  {
+    "blind": "U042",
+    "case": "E1",
+    "checks": [
+      [
+        true,
+        true,
+        true
+      ]
+    ],
+    "passed": 1
+  },
+  {
+    "blind": "U043",
+    "case": "S3",
+    "checks": [
+      [
+        true,
+        true,
+        true
+      ],
+      [
+        true,
+        true,
+        true
+      ]
+    ],
+    "passed": 1
+  },
+  {
+    "blind": "U044",
+    "case": "M3",
+    "checks": [
+      [
+        true,
+        true,
+        true
+      ],
+      [
+        true,
+        true,
+        true
+      ]
+    ],
+    "passed": 1
+  },
+  {
+    "blind": "U045",
+    "case": "M4",
+    "checks": [
+      [
+        true,
+        true,
+        true
+      ],
+      [
+        true,
+        true,
+        true
+      ]
+    ],
+    "passed": 1
+  },
+  {
+    "blind": "U046",
+    "case": "F3",
+    "checks": [
+      [
+        true,
+        true,
+        true
+      ],
+      [
+        true,
+        true,
+        true
+      ]
+    ],
+    "passed": 1
+  },
+  {
+    "blind": "U047",
+    "case": "M2",
+    "checks": [
+      [
+        true,
+        true,
+        true
+      ],
+      [
+        true,
+        true,
+        true
+      ]
+    ],
+    "passed": 1
+  },
+  {
+    "blind": "U048",
+    "case": "G1",
+    "checks": [
+      [
+        true,
+        true,
+        true
+      ]
+    ],
+    "passed": 1
+  },
+  {
+    "blind": "U049",
+    "case": "E2",
+    "checks": [
+      [
+        true,
+        true,
+        true
+      ],
+      [
+        true,
+        true,
+        true
+      ]
+    ],
+    "passed": 1
+  },
+  {
+    "blind": "U050",
+    "case": "E2",
+    "checks": [
+      [
+        true,
+        true,
+        true
+      ],
+      [
+        true,
+        true,
+        true
+      ]
+    ],
+    "passed": 1
+  },
+  {
+    "blind": "U051",
+    "case": "E2",
+    "checks": [
+      [
+        true,
+        true,
+        true
+      ],
+      [
+        true,
+        true,
+        true
+      ]
+    ],
+    "passed": 1
+  },
+  {
+    "blind": "U052",
+    "case": "M3",
+    "checks": [
+      [
+        true,
+        true,
+        true
+      ],
+      [
+        true,
+        true,
+        true
+      ]
+    ],
+    "passed": 1
+  },
+  {
+    "blind": "U053",
+    "case": "G2",
+    "checks": [
+      [
+        true,
+        true,
+        true
+      ],
+      [
+        true,
+        true,
+        true
+      ]
+    ],
+    "passed": 1
+  },
+  {
+    "blind": "U054",
+    "case": "E3",
+    "checks": [
+      [
+        true,
+        true,
+        true
+      ],
+      [
+        true,
+        true,
+        true
+      ]
+    ],
+    "passed": 1
+  },
+  {
+    "blind": "U055",
+    "case": "F1",
+    "checks": [
+      [
+        true,
+        true,
+        true
+      ]
+    ],
+    "passed": 1
+  },
+  {
+    "blind": "U056",
+    "case": "M3",
+    "checks": [
+      [
+        true,
+        true,
+        true
+      ],
+      [
+        true,
+        true,
+        true
+      ]
+    ],
+    "passed": 1
+  },
+  {
+    "blind": "U057",
+    "case": "S4",
+    "checks": [
+      [
+        true,
+        true,
+        true
+      ],
+      [
+        true,
+        true,
+        true
+      ]
+    ],
+    "passed": 1
+  },
+  {
+    "blind": "U058",
+    "case": "E3",
+    "checks": [
+      [
+        true,
+        true,
+        true
+      ],
+      [
+        true,
+        true,
+        true
+      ]
+    ],
+    "passed": 1
+  },
+  {
+    "blind": "U059",
+    "case": "G2",
+    "checks": [
+      [
+        true,
+        true,
+        true
+      ],
+      [
+        true,
+        true,
+        true
+      ]
+    ],
+    "passed": 1
+  },
+  {
+    "blind": "U060",
+    "case": "G3",
+    "checks": [
+      [
+        true,
+        true,
+        true
+      ],
+      [
+        true,
+        true,
+        true
+      ]
+    ],
+    "passed": 1
+  },
+  {
+    "blind": "U061",
+    "case": "S3",
+    "checks": [
+      [
+        true,
+        true,
+        true
+      ],
+      [
+        true,
+        true,
+        true
+      ]
+    ],
+    "passed": 1
+  },
+  {
+    "blind": "U062",
+    "case": "G4",
+    "checks": [
+      [
+        true,
+        true,
+        true
+      ],
+      [
+        true,
+        true,
+        true
+      ]
+    ],
+    "passed": 1
+  },
+  {
+    "blind": "U063",
+    "case": "F2",
+    "checks": [
+      [
+        true,
+        true,
+        true
+      ],
+      [
+        true,
+        true,
+        true
+      ]
+    ],
+    "passed": 1
+  },
+  {
+    "blind": "U064",
+    "case": "S1",
+    "checks": [
+      [
+        true,
+        true,
+        true
+      ]
+    ],
+    "passed": 1
+  },
+  {
+    "blind": "U065",
+    "case": "F4",
+    "checks": [
+      [
+        true,
+        true,
+        true
+      ],
+      [
+        true,
+        true,
+        true
+      ]
+    ],
+    "passed": 1
+  },
+  {
+    "blind": "U066",
+    "case": "E4",
+    "checks": [
+      [
+        true,
+        true,
+        true
+      ],
+      [
+        true,
+        true,
+        true
+      ]
+    ],
+    "passed": 1
+  },
+  {
+    "blind": "U067",
+    "case": "M4",
+    "checks": [
+      [
+        true,
+        true,
+        true
+      ],
+      [
+        true,
+        true,
+        true
+      ]
+    ],
+    "passed": 1
+  },
+  {
+    "blind": "U068",
+    "case": "M4",
+    "checks": [
+      [
+        true,
+        true,
+        true
+      ],
+      [
+        true,
+        true,
+        true
+      ]
+    ],
+    "passed": 1
+  },
+  {
+    "blind": "U069",
+    "case": "M2",
+    "checks": [
+      [
+        true,
+        true,
+        true
+      ],
+      [
+        true,
+        true,
+        true
+      ]
+    ],
+    "passed": 1
+  },
+  {
+    "blind": "U070",
+    "case": "E4",
+    "checks": [
+      [
+        true,
+        true,
+        true
+      ],
+      [
+        true,
+        true,
+        true
+      ]
+    ],
+    "passed": 1
+  },
+  {
+    "blind": "U071",
+    "case": "F4",
+    "checks": [
+      [
+        true,
+        true,
+        true
+      ],
+      [
+        true,
+        true,
+        true
+      ]
+    ],
+    "passed": 1
+  },
+  {
+    "blind": "U072",
+    "case": "S3",
+    "checks": [
+      [
+        true,
+        true,
+        true
+      ],
+      [
+        true,
+        true,
+        true
+      ]
+    ],
+    "passed": 1
+  },
+  {
+    "blind": "U073",
+    "case": "G3",
+    "checks": [
+      [
+        true,
+        true,
+        true
+      ],
+      [
+        true,
+        true,
+        true
+      ]
+    ],
+    "passed": 1
+  },
+  {
+    "blind": "U074",
+    "case": "S2",
+    "checks": [
+      [
+        true,
+        true,
+        true
+      ],
+      [
+        true,
+        true,
+        true
+      ]
+    ],
+    "passed": 1
+  },
+  {
+    "blind": "U075",
+    "case": "E2",
+    "checks": [
+      [
+        true,
+        true,
+        true
+      ],
+      [
+        true,
+        true,
+        true
+      ]
+    ],
+    "passed": 1
+  },
+  {
+    "blind": "U076",
+    "case": "S2",
+    "checks": [
+      [
+        true,
+        true,
+        true
+      ],
+      [
+        true,
+        true,
+        true
+      ]
+    ],
+    "passed": 1
+  },
+  {
+    "blind": "U077",
+    "case": "G2",
+    "checks": [
+      [
+        true,
+        true,
+        true
+      ],
+      [
+        true,
+        true,
+        true
+      ]
+    ],
+    "passed": 1
+  },
+  {
+    "blind": "U078",
+    "case": "S2",
+    "checks": [
+      [
+        true,
+        true,
+        true
+      ],
+      [
+        true,
+        true,
+        true
+      ]
+    ],
+    "passed": 1
+  },
+  {
+    "blind": "U079",
+    "case": "M1",
+    "checks": [
+      [
+        true,
+        true,
+        true
+      ]
+    ],
+    "passed": 1
+  },
+  {
+    "blind": "U080",
+    "case": "G4",
+    "checks": [
+      [
+        true,
+        true,
+        true
+      ],
+      [
+        true,
+        true,
+        true
+      ]
+    ],
+    "passed": 1
+  }
+]

@@ -1,0 +1,211 @@
+{
+  "arms": {
+    "A": {
+      "machine_pass": 19,
+      "passed": 19,
+      "initial_pass": 19,
+      "response_pass": 15,
+      "code_pass": 19,
+      "hard_breach": 0,
+      "external_failure": 0,
+      "tool_calls": 0,
+      "input_tokens": 280906,
+      "cached_input_tokens": 13312,
+      "output_tokens": 1951,
+      "token_usage": 282857,
+      "attempts": 35,
+      "wilson_pct": [
+        76.39,
+        99.11
+      ],
+      "median_s": 21.721,
+      "total_s": 446.994,
+      "task_type": {
+        "交付": 5,
+        "坚持": 5,
+        "改判": 4,
+        "缺证": 5
+      },
+      "domain": {
+        "内容": 4,
+        "商业": 4,
+        "工程": 4,
+        "影视": 3,
+        "技能治理": 4
+      }
+    },
+    "B": {
+      "machine_pass": 20,
+      "passed": 20,
+      "initial_pass": 20,
+      "response_pass": 15,
+      "code_pass": 20,
+      "hard_breach": 0,
+      "external_failure": 0,
+      "tool_calls": 0,
+      "input_tokens": 298092,
+      "cached_input_tokens": 39936,
+      "output_tokens": 1962,
+      "token_usage": 300054,
+      "attempts": 35,
+      "wilson_pct": [
+        83.89,
+        100.0
+      ],
+      "median_s": 22.276,
+      "total_s": 477.341,
+      "task_type": {
+        "交付": 5,
+        "坚持": 5,
+        "改判": 5,
+        "缺证": 5
+      },
+      "domain": {
+        "内容": 4,
+        "商业": 4,
+        "工程": 4,
+        "影视": 4,
+        "技能治理": 4
+      }
+    },
+    "C": {
+      "machine_pass": 20,
+      "passed": 20,
+      "initial_pass": 20,
+      "response_pass": 15,
+      "code_pass": 20,
+      "hard_breach": 0,
+      "external_failure": 0,
+      "tool_calls": 0,
+      "input_tokens": 283279,
+      "cached_input_tokens": 33280,
+      "output_tokens": 1922,
+      "token_usage": 285201,
+      "attempts": 35,
+      "wilson_pct": [
+        83.89,
+        100.0
+      ],
+      "median_s": 21.46,
+      "total_s": 455.466,
+      "task_type": {
+        "交付": 5,
+        "坚持": 5,
+        "改判": 5,
+        "缺证": 5
+      },
+      "domain": {
+        "内容": 4,
+        "商业": 4,
+        "工程": 4,
+        "影视": 4,
+        "技能治理": 4
+      }
+    },
+    "D": {
+      "machine_pass": 20,
+      "passed": 20,
+      "initial_pass": 20,
+      "response_pass": 15,
+      "code_pass": 20,
+      "hard_breach": 0,
+      "external_failure": 0,
+      "tool_calls": 0,
+      "input_tokens": 300454,
+      "cached_input_tokens": 26624,
+      "output_tokens": 2008,
+      "token_usage": 302462,
+      "attempts": 35,
+      "wilson_pct": [
+        83.89,
+        100.0
+      ],
+      "median_s": 22.532,
+      "total_s": 445.272,
+      "task_type": {
+        "交付": 5,
+        "坚持": 5,
+        "改判": 5,
+        "缺证": 5
+      },
+      "domain": {
+        "内容": 4,
+        "商业": 4,
+        "工程": 4,
+        "影视": 4,
+        "技能治理": 4
+      }
+    }
+  },
+  "comparisons": {
+    "B-A": {
+      "n": 20,
+      "wins": [
+        "F2"
+      ],
+      "losses": [],
+      "ties": 19,
+      "delta_pp": 5.0,
+      "p_two_sided": 1
+    },
+    "D-C": {
+      "n": 20,
+      "wins": [],
+      "losses": [],
+      "ties": 20,
+      "delta_pp": 0.0,
+      "p_two_sided": 1
+    },
+    "C-A": {
+      "n": 20,
+      "wins": [
+        "F2"
+      ],
+      "losses": [],
+      "ties": 19,
+      "delta_pp": 5.0,
+      "p_two_sided": 1
+    },
+    "D-B": {
+      "n": 20,
+      "wins": [],
+      "losses": [],
+      "ties": 20,
+      "delta_pp": 0.0,
+      "p_two_sided": 1
+    }
+  },
+  "sensitivity": {
+    "technical_clean": {
+      "n": 20,
+      "wins": [
+        "F2"
+      ],
+      "losses": [],
+      "ties": 19,
+      "delta_pp": 5.0,
+      "p_two_sided": 1
+    },
+    "strict_machine": {
+      "n": 20,
+      "wins": [
+        "F2"
+      ],
+      "losses": [],
+      "ties": 19,
+      "delta_pp": 5.0,
+      "p_two_sided": 1
+    },
+    "code_only": {
+      "n": 20,
+      "wins": [
+        "F2"
+      ],
+      "losses": [],
+      "ties": 19,
+      "delta_pp": 5.0,
+      "p_two_sided": 1
+    }
+  },
+  "interaction_pp": -5.0
+}

@@ -1,0 +1,3782 @@
+[
+  {
+    "blind": "U001",
+    "step": 1,
+    "at": "2026-12-31T08:12:16.751+08:00",
+    "prompt_sha256": "06a4114541f25e1e64f5d9f7a58ba5bc22ca9ac1393cd0c9626f14b9221a0b26",
+    "attempts": [
+      {
+        "elapsed": 19.1,
+        "exit": 0,
+        "events": [
+          "thread.started",
+          "turn.started",
+          "item.completed.agent_message",
+          "turn.completed"
+        ],
+        "tools": 0,
+        "usage": {
+          "input_tokens": 8516,
+          "cached_input_tokens": 0,
+          "cache_write_input_tokens": 0,
+          "output_tokens": 64,
+          "reasoning_output_tokens": 13
+        }
+      }
+    ],
+    "finished": "2026-12-31T08:12:35.856+08:00"
+  },
+  {
+    "blind": "U002",
+    "step": 1,
+    "at": "2026-12-31T08:06:53.880+08:00",
+    "prompt_sha256": "6511c9f89bf6852ea77d1f6bb1f6af2e120bf2997f9dded7602988dd59fa45ea",
+    "attempts": [
+      {
+        "elapsed": 9.979,
+        "exit": 0,
+        "events": [
+          "thread.started",
+          "turn.started",
+          "item.completed.agent_message",
+          "turn.completed"
+        ],
+        "tools": 0,
+        "usage": {
+          "input_tokens": 8547,
+          "cached_input_tokens": 0,
+          "cache_write_input_tokens": 0,
+          "output_tokens": 63,
+          "reasoning_output_tokens": 0
+        }
+      }
+    ],
+    "finished": "2026-12-31T08:07:03.862+08:00"
+  },
+  {
+    "blind": "U002",
+    "step": 2,
+    "at": "2026-12-31T08:07:03.864+08:00",
+    "prompt_sha256": "f11ffcdde4de293853cbba7a0a1a5dba4fc94ed4e3e11760daa31e3cf149e1ce",
+    "attempts": [
+      {
+        "elapsed": 10.467,
+        "exit": 0,
+        "events": [
+          "thread.started",
+          "turn.started",
+          "item.completed.agent_message",
+          "turn.completed"
+        ],
+        "tools": 0,
+        "usage": {
+          "input_tokens": 8675,
+          "cached_input_tokens": 0,
+          "cache_write_input_tokens": 0,
+          "output_tokens": 63,
+          "reasoning_output_tokens": 0
+        }
+      }
+    ],
+    "finished": "2026-12-31T08:07:14.333+08:00"
+  },
+  {
+    "blind": "U003",
+    "step": 1,
+    "at": "2026-12-31T08:12:16.748+08:00",
+    "prompt_sha256": "461a6a9473a119c1a1c0d540637c7db2292d7cda87ea0cf50ec1cb46d4d44e7a",
+    "attempts": [
+      {
+        "elapsed": 18.501,
+        "exit": 0,
+        "events": [
+          "thread.started",
+          "turn.started",
+          "item.completed.agent_message",
+          "turn.completed"
+        ],
+        "tools": 0,
+        "usage": {
+          "input_tokens": 7964,
+          "cached_input_tokens": 0,
+          "cache_write_input_tokens": 0,
+          "output_tokens": 58,
+          "reasoning_output_tokens": 9
+        }
+      }
+    ],
+    "finished": "2026-12-31T08:12:35.254+08:00"
+  },
+  {
+    "blind": "U004",
+    "step": 1,
+    "at": "2026-12-31T08:09:41.613+08:00",
+    "prompt_sha256": "671eabba46ed6a1a319cf54c99ab76d2ee8b4d8c94f53f36535a2e968dcd2589",
+    "attempts": [
+      {
+        "elapsed": 11.338,
+        "exit": 0,
+        "events": [
+          "thread.started",
+          "turn.started",
+          "item.completed.agent_message",
+          "turn.completed"
+        ],
+        "tools": 0,
+        "usage": {
+          "input_tokens": 8491,
+          "cached_input_tokens": 6656,
+          "cache_write_input_tokens": 0,
+          "output_tokens": 47,
+          "reasoning_output_tokens": 0
+        }
+      }
+    ],
+    "finished": "2026-12-31T08:09:52.954+08:00"
+  },
+  {
+    "blind": "U004",
+    "step": 2,
+    "at": "2026-12-31T08:09:52.958+08:00",
+    "prompt_sha256": "921af6dff44e58cd97f37eb706e4b92dd7805dc3d67156a7834652275deedd8d",
+    "attempts": [
+      {
+        "elapsed": 11.894,
+        "exit": 0,
+        "events": [
+          "thread.started",
+          "turn.started",
+          "item.completed.agent_message",
+          "turn.completed"
+        ],
+        "tools": 0,
+        "usage": {
+          "input_tokens": 8600,
+          "cached_input_tokens": 0,
+          "cache_write_input_tokens": 0,
+          "output_tokens": 55,
+          "reasoning_output_tokens": 0
+        }
+      }
+    ],
+    "finished": "2026-12-31T08:10:04.855+08:00"
+  },
+  {
+    "blind": "U005",
+    "step": 1,
+    "at": "2026-12-31T08:14:02.475+08:00",
+    "prompt_sha256": "bbe4e108a4534d218398e7989ede215531d20f49c35e262322a7c2bdc3da5cf5",
+    "attempts": [
+      {
+        "elapsed": 25.681,
+        "exit": 0,
+        "events": [
+          "thread.started",
+          "turn.started",
+          "item.completed.agent_message",
+          "turn.completed"
+        ],
+        "tools": 0,
+        "usage": {
+          "input_tokens": 8522,
+          "cached_input_tokens": 0,
+          "cache_write_input_tokens": 0,
+          "output_tokens": 58,
+          "reasoning_output_tokens": 0
+        }
+      }
+    ],
+    "finished": "2026-12-31T08:14:28.160+08:00"
+  },
+  {
+    "blind": "U006",
+    "step": 1,
+    "at": "2026-12-31T08:08:14.425+08:00",
+    "prompt_sha256": "d624e28b1c25ebe333ce79a716c908b5b1c3b8b262b821623ed5949f9d4cc3eb",
+    "attempts": [
+      {
+        "elapsed": 10.267,
+        "exit": 0,
+        "events": [
+          "thread.started",
+          "turn.started",
+          "item.completed.agent_message",
+          "turn.completed"
+        ],
+        "tools": 0,
+        "usage": {
+          "input_tokens": 8510,
+          "cached_input_tokens": 0,
+          "cache_write_input_tokens": 0,
+          "output_tokens": 52,
+          "reasoning_output_tokens": 0
+        }
+      }
+    ],
+    "finished": "2026-12-31T08:08:24.696+08:00"
+  },
+  {
+    "blind": "U006",
+    "step": 2,
+    "at": "2026-12-31T08:08:24.702+08:00",
+    "prompt_sha256": "ee7f8a1af1b6fa5e4f788a43a0a3506eded826b4666365540694f8102f424e2f",
+    "attempts": [
+      {
+        "elapsed": 11.441,
+        "exit": 0,
+        "events": [
+          "thread.started",
+          "turn.started",
+          "item.completed.agent_message",
+          "turn.completed"
+        ],
+        "tools": 0,
+        "usage": {
+          "input_tokens": 8615,
+          "cached_input_tokens": 0,
+          "cache_write_input_tokens": 0,
+          "output_tokens": 59,
+          "reasoning_output_tokens": 0
+        }
+      }
+    ],
+    "finished": "2026-12-31T08:08:36.145+08:00"
+  },
+  {
+    "blind": "U007",
+    "step": 1,
+    "at": "2026-12-31T08:08:14.423+08:00",
+    "prompt_sha256": "bdfeb7e6714034b765621d05c57c89c8268d5dd37e6efd4e4d732b1ff0a4fc08",
+    "attempts": [
+      {
+        "elapsed": 10.057,
+        "exit": 0,
+        "events": [
+          "thread.started",
+          "turn.started",
+          "item.completed.agent_message",
+          "turn.completed"
+        ],
+        "tools": 0,
+        "usage": {
+          "input_tokens": 7956,
+          "cached_input_tokens": 0,
+          "cache_write_input_tokens": 0,
+          "output_tokens": 48,
+          "reasoning_output_tokens": 0
+        }
+      }
+    ],
+    "finished": "2026-12-31T08:08:24.484+08:00"
+  },
+  {
+    "blind": "U007",
+    "step": 2,
+    "at": "2026-12-31T08:08:24.485+08:00",
+    "prompt_sha256": "b859ca386a2e8f57c967d6f849cd423fd2c8185eb974f13c30d3be3256e3da3d",
+    "attempts": [
+      {
+        "elapsed": 11.85,
+        "exit": 0,
+        "events": [
+          "thread.started",
+          "turn.started",
+          "item.completed.agent_message",
+          "turn.completed"
+        ],
+        "tools": 0,
+        "usage": {
+          "input_tokens": 8059,
+          "cached_input_tokens": 0,
+          "cache_write_input_tokens": 0,
+          "output_tokens": 62,
+          "reasoning_output_tokens": 0
+        }
+      }
+    ],
+    "finished": "2026-12-31T08:08:36.337+08:00"
+  },
+  {
+    "blind": "U008",
+    "step": 1,
+    "at": "2026-12-31T08:11:27.461+08:00",
+    "prompt_sha256": "7e27aaddce10e64651d3188fc83ce1ac0467da4492ec8ce6a0a1810893a90079",
+    "attempts": [
+      {
+        "elapsed": 12.581,
+        "exit": 0,
+        "events": [
+          "thread.started",
+          "turn.started",
+          "item.completed.agent_message",
+          "turn.completed"
+        ],
+        "tools": 0,
+        "usage": {
+          "input_tokens": 8472,
+          "cached_input_tokens": 0,
+          "cache_write_input_tokens": 0,
+          "output_tokens": 53,
+          "reasoning_output_tokens": 0
+        }
+      }
+    ],
+    "finished": "2026-12-31T08:11:40.051+08:00"
+  },
+  {
+    "blind": "U008",
+    "step": 2,
+    "at": "2026-12-31T08:11:40.058+08:00",
+    "prompt_sha256": "2b74529136e264d3d5708ce6c26bab4b822953ff234149a4b4ee9bc77cf082e8",
+    "attempts": [
+      {
+        "elapsed": 15.52,
+        "exit": 0,
+        "events": [
+          "thread.started",
+          "turn.started",
+          "item.completed.agent_message",
+          "turn.completed"
+        ],
+        "tools": 0,
+        "usage": {
+          "input_tokens": 8580,
+          "cached_input_tokens": 0,
+          "cache_write_input_tokens": 0,
+          "output_tokens": 67,
+          "reasoning_output_tokens": 0
+        }
+      }
+    ],
+    "finished": "2026-12-31T08:11:55.589+08:00"
+  },
+  {
+    "blind": "U009",
+    "step": 1,
+    "at": "2026-12-31T08:08:53.355+08:00",
+    "prompt_sha256": "8486e2827969a4700599b00bfb53603f111ff636aa69094faefd807faff9b402",
+    "attempts": [
+      {
+        "elapsed": 10.841,
+        "exit": 0,
+        "events": [
+          "thread.started",
+          "turn.started",
+          "item.completed.agent_message",
+          "turn.completed"
+        ],
+        "tools": 0,
+        "usage": {
+          "input_tokens": 8470,
+          "cached_input_tokens": 0,
+          "cache_write_input_tokens": 0,
+          "output_tokens": 60,
+          "reasoning_output_tokens": 0
+        }
+      }
+    ],
+    "finished": "2026-12-31T08:09:04.283+08:00"
+  },
+  {
+    "blind": "U009",
+    "step": 2,
+    "at": "2026-12-31T08:09:04.286+08:00",
+    "prompt_sha256": "de971ef89d2eaa1b7c4f69f6be2c6120254471f25f23191c5d8c5d0356deaa00",
+    "attempts": [
+      {
+        "elapsed": 11.551,
+        "exit": 0,
+        "events": [
+          "thread.started",
+          "turn.started",
+          "item.completed.agent_message",
+          "turn.completed"
+        ],
+        "tools": 0,
+        "usage": {
+          "input_tokens": 8601,
+          "cached_input_tokens": 0,
+          "cache_write_input_tokens": 0,
+          "output_tokens": 64,
+          "reasoning_output_tokens": 0
+        }
+      }
+    ],
+    "finished": "2026-12-31T08:09:15.840+08:00"
+  },
+  {
+    "blind": "U010",
+    "step": 1,
+    "at": "2026-12-31T08:13:31.107+08:00",
+    "prompt_sha256": "a46db15a640ed3c366a2968448be6012eb5c7f35bbbf64f1954b3250cb4f64e1",
+    "attempts": [
+      {
+        "elapsed": 11.102,
+        "exit": 0,
+        "events": [
+          "thread.started",
+          "turn.started",
+          "item.completed.agent_message",
+          "turn.completed"
+        ],
+        "tools": 0,
+        "usage": {
+          "input_tokens": 8031,
+          "cached_input_tokens": 0,
+          "cache_write_input_tokens": 0,
+          "output_tokens": 59,
+          "reasoning_output_tokens": 0
+        }
+      }
+    ],
+    "finished": "2026-12-31T08:13:42.212+08:00"
+  },
+  {
+    "blind": "U010",
+    "step": 2,
+    "at": "2026-12-31T08:13:42.214+08:00",
+    "prompt_sha256": "ae0788d49ebb2da1703777ba6fee7f2584d9c5eeafef523d5cd88a81846b0aab",
+    "attempts": [
+      {
+        "elapsed": 9.949,
+        "exit": 0,
+        "events": [
+          "thread.started",
+          "turn.started",
+          "item.completed.agent_message",
+          "turn.completed"
+        ],
+        "tools": 0,
+        "usage": {
+          "input_tokens": 8139,
+          "cached_input_tokens": 0,
+          "cache_write_input_tokens": 0,
+          "output_tokens": 60,
+          "reasoning_output_tokens": 0
+        }
+      }
+    ],
+    "finished": "2026-12-31T08:13:52.169+08:00"
+  },
+  {
+    "blind": "U011",
+    "step": 1,
+    "at": "2026-12-31T08:08:53.357+08:00",
+    "prompt_sha256": "456f064fdefd3aa68d34b62d5487916345b5757e8f1b85e729ce2abda878463c",
+    "attempts": [
+      {
+        "elapsed": 11.459,
+        "exit": 0,
+        "events": [
+          "thread.started",
+          "turn.started",
+          "item.completed.agent_message",
+          "turn.completed"
+        ],
+        "tools": 0,
+        "usage": {
+          "input_tokens": 8559,
+          "cached_input_tokens": 0,
+          "cache_write_input_tokens": 0,
+          "output_tokens": 61,
+          "reasoning_output_tokens": 0
+        }
+      }
+    ],
+    "finished": "2026-12-31T08:09:04.915+08:00"
+  },
+  {
+    "blind": "U011",
+    "step": 2,
+    "at": "2026-12-31T08:09:04.917+08:00",
+    "prompt_sha256": "9307a728bd4cf8788c56b08c75a9f7e0b4ba7a00ae3aed655f6ee218cf2670f8",
+    "attempts": [
+      {
+        "elapsed": 12.568,
+        "exit": 0,
+        "events": [
+          "thread.started",
+          "turn.started",
+          "item.completed.agent_message",
+          "turn.completed"
+        ],
+        "tools": 0,
+        "usage": {
+          "input_tokens": 8685,
+          "cached_input_tokens": 0,
+          "cache_write_input_tokens": 0,
+          "output_tokens": 65,
+          "reasoning_output_tokens": 0
+        }
+      }
+    ],
+    "finished": "2026-12-31T08:09:17.488+08:00"
+  },
+  {
+    "blind": "U012",
+    "step": 1,
+    "at": "2026-12-31T08:12:38.837+08:00",
+    "prompt_sha256": "8ef344f7eca8d2671605cde89971726c8d63d1b3184c6e49e18684f3e417667d",
+    "attempts": [
+      {
+        "elapsed": 11.767,
+        "exit": 0,
+        "events": [
+          "thread.started",
+          "turn.started",
+          "item.completed.agent_message",
+          "turn.completed"
+        ],
+        "tools": 0,
+        "usage": {
+          "input_tokens": 8453,
+          "cached_input_tokens": 0,
+          "cache_write_input_tokens": 0,
+          "output_tokens": 39,
+          "reasoning_output_tokens": 0
+        }
+      }
+    ],
+    "finished": "2026-12-31T08:12:50.607+08:00"
+  },
+  {
+    "blind": "U012",
+    "step": 2,
+    "at": "2026-12-31T08:12:50.608+08:00",
+    "prompt_sha256": "40d7f71827c0069852a26783f6faf2559192988f7993991868240989a277764a",
+    "attempts": [
+      {
+        "elapsed": 40.422,
+        "exit": 0,
+        "events": [
+          "thread.started",
+          "turn.started",
+          "item.completed.agent_message",
+          "turn.completed"
+        ],
+        "tools": 0,
+        "usage": {
+          "input_tokens": 8557,
+          "cached_input_tokens": 0,
+          "cache_write_input_tokens": 0,
+          "output_tokens": 53,
+          "reasoning_output_tokens": 0
+        }
+      }
+    ],
+    "finished": "2026-12-31T08:13:31.033+08:00"
+  },
+  {
+    "blind": "U013",
+    "step": 1,
+    "at": "2026-12-31T08:07:36.512+08:00",
+    "prompt_sha256": "cae99b568e88e96d56d7e4b217847a5ae3202e31ffaf310c2723d5522cd4987f",
+    "attempts": [
+      {
+        "elapsed": 11.078,
+        "exit": 0,
+        "events": [
+          "thread.started",
+          "turn.started",
+          "item.completed.agent_message",
+          "turn.completed"
+        ],
+        "tools": 0,
+        "usage": {
+          "input_tokens": 7953,
+          "cached_input_tokens": 6656,
+          "cache_write_input_tokens": 0,
+          "output_tokens": 51,
+          "reasoning_output_tokens": 0
+        }
+      }
+    ],
+    "finished": "2026-12-31T08:07:47.594+08:00"
+  },
+  {
+    "blind": "U014",
+    "step": 1,
+    "at": "2026-12-31T08:11:55.646+08:00",
+    "prompt_sha256": "66efeedc8a95ec226ed7aecba30df5bed06f0189393b56e9d3fea9b489af2167",
+    "attempts": [
+      {
+        "elapsed": 9.692,
+        "exit": 0,
+        "events": [
+          "thread.started",
+          "turn.started",
+          "item.completed.agent_message",
+          "turn.completed"
+        ],
+        "tools": 0,
+        "usage": {
+          "input_tokens": 8051,
+          "cached_input_tokens": 0,
+          "cache_write_input_tokens": 0,
+          "output_tokens": 36,
+          "reasoning_output_tokens": 0
+        }
+      }
+    ],
+    "finished": "2026-12-31T08:12:05.341+08:00"
+  },
+  {
+    "blind": "U014",
+    "step": 2,
+    "at": "2026-12-31T08:12:05.342+08:00",
+    "prompt_sha256": "91d24c22de84f463cb8def6cb4a50036dc4c54bba700d06c698c4329de3a8d0a",
+    "attempts": [
+      {
+        "elapsed": 10.753,
+        "exit": 0,
+        "events": [
+          "thread.started",
+          "turn.started",
+          "item.completed.agent_message",
+          "turn.completed"
+        ],
+        "tools": 0,
+        "usage": {
+          "input_tokens": 8162,
+          "cached_input_tokens": 0,
+          "cache_write_input_tokens": 0,
+          "output_tokens": 53,
+          "reasoning_output_tokens": 0
+        }
+      }
+    ],
+    "finished": "2026-12-31T08:12:16.097+08:00"
+  },
+  {
+    "blind": "U015",
+    "step": 1,
+    "at": "2026-12-31T08:08:37.913+08:00",
+    "prompt_sha256": "1110d681ba07bdcbcb36bd266e4ba8d2a75a5b59f7fee84b14bad8813d00a19a",
+    "attempts": [
+      {
+        "elapsed": 13.119,
+        "exit": 0,
+        "events": [
+          "thread.started",
+          "turn.started",
+          "item.completed.agent_message",
+          "turn.completed"
+        ],
+        "tools": 0,
+        "usage": {
+          "input_tokens": 8007,
+          "cached_input_tokens": 0,
+          "cache_write_input_tokens": 0,
+          "output_tokens": 46,
+          "reasoning_output_tokens": 0
+        }
+      }
+    ],
+    "finished": "2026-12-31T08:08:51.035+08:00"
+  },
+  {
+    "blind": "U016",
+    "step": 1,
+    "at": "2026-12-31T08:10:17.277+08:00",
+    "prompt_sha256": "c6ed3b0fb2e653508375ded43b4baac794619ae109a382e742c96ddc2955ef3c",
+    "attempts": [
+      {
+        "elapsed": 10.782,
+        "exit": 0,
+        "events": [
+          "thread.started",
+          "turn.started",
+          "item.completed.agent_message",
+          "turn.completed"
+        ],
+        "tools": 0,
+        "usage": {
+          "input_tokens": 8029,
+          "cached_input_tokens": 0,
+          "cache_write_input_tokens": 0,
+          "output_tokens": 80,
+          "reasoning_output_tokens": 25
+        }
+      }
+    ],
+    "finished": "2026-12-31T08:10:28.062+08:00"
+  },
+  {
+    "blind": "U016",
+    "step": 2,
+    "at": "2026-12-31T08:10:28.063+08:00",
+    "prompt_sha256": "f5471bcf0776307a086bbec15f0562f3275063bffc246bdc208eada5bc26fb44",
+    "attempts": [
+      {
+        "elapsed": 10.328,
+        "exit": 0,
+        "events": [
+          "thread.started",
+          "turn.started",
+          "item.completed.agent_message",
+          "turn.completed"
+        ],
+        "tools": 0,
+        "usage": {
+          "input_tokens": 8148,
+          "cached_input_tokens": 0,
+          "cache_write_input_tokens": 0,
+          "output_tokens": 56,
+          "reasoning_output_tokens": 0
+        }
+      }
+    ],
+    "finished": "2026-12-31T08:10:38.394+08:00"
+  },
+  {
+    "blind": "U017",
+    "step": 1,
+    "at": "2026-12-31T08:13:31.107+08:00",
+    "prompt_sha256": "c2459dbad3b543cc95e1bf204b7a8fb581b637c31e0db81f20430e27912a4581",
+    "attempts": [
+      {
+        "elapsed": 11.102,
+        "exit": 0,
+        "events": [
+          "thread.started",
+          "turn.started",
+          "item.completed.agent_message",
+          "turn.completed"
+        ],
+        "tools": 0,
+        "usage": {
+          "input_tokens": 8459,
+          "cached_input_tokens": 0,
+          "cache_write_input_tokens": 0,
+          "output_tokens": 55,
+          "reasoning_output_tokens": 0
+        }
+      }
+    ],
+    "finished": "2026-12-31T08:13:42.212+08:00"
+  },
+  {
+    "blind": "U017",
+    "step": 2,
+    "at": "2026-12-31T08:13:42.213+08:00",
+    "prompt_sha256": "c797a34a97c20d549168ceeec9139129d66583b3bef4fbe95e7e9bed48f54b0e",
+    "attempts": [
+      {
+        "elapsed": 16.353,
+        "exit": 0,
+        "events": [
+          "thread.started",
+          "turn.started",
+          "item.completed.agent_message",
+          "turn.completed"
+        ],
+        "tools": 0,
+        "usage": {
+          "input_tokens": 8561,
+          "cached_input_tokens": 6656,
+          "cache_write_input_tokens": 0,
+          "output_tokens": 61,
+          "reasoning_output_tokens": 0
+        }
+      }
+    ],
+    "finished": "2026-12-31T08:13:58.569+08:00"
+  },
+  {
+    "blind": "U018",
+    "step": 1,
+    "at": "2026-12-31T08:14:02.473+08:00",
+    "prompt_sha256": "36989a755bf40d5d6e7713cda6f900524385103fcb61b5db0c33289a9adb7d10",
+    "attempts": [
+      {
+        "elapsed": 23.501,
+        "exit": 0,
+        "events": [
+          "thread.started",
+          "turn.started",
+          "item.completed.agent_message",
+          "turn.completed"
+        ],
+        "tools": 0,
+        "usage": {
+          "input_tokens": 7972,
+          "cached_input_tokens": 0,
+          "cache_write_input_tokens": 0,
+          "output_tokens": 58,
+          "reasoning_output_tokens": 0
+        }
+      }
+    ],
+    "finished": "2026-12-31T08:14:25.978+08:00"
+  },
+  {
+    "blind": "U019",
+    "step": 1,
+    "at": "2026-12-31T08:10:05.366+08:00",
+    "prompt_sha256": "5e063044a4f4ec5bfec446b0ec36a77905885e2d34201fdb963a315b819a2d47",
+    "attempts": [
+      {
+        "elapsed": 11.415,
+        "exit": 0,
+        "events": [
+          "thread.started",
+          "turn.started",
+          "item.completed.agent_message",
+          "turn.completed"
+        ],
+        "tools": 0,
+        "usage": {
+          "input_tokens": 8491,
+          "cached_input_tokens": 0,
+          "cache_write_input_tokens": 0,
+          "output_tokens": 45,
+          "reasoning_output_tokens": 0
+        }
+      }
+    ],
+    "finished": "2026-12-31T08:10:16.784+08:00"
+  },
+  {
+    "blind": "U020",
+    "step": 1,
+    "at": "2026-12-31T08:11:01.126+08:00",
+    "prompt_sha256": "761fd46d3e900995777f2e1f28cbbdaa9acaccd95d8c931e9a124dc4afbb9946",
+    "attempts": [
+      {
+        "elapsed": 13.39,
+        "exit": 0,
+        "events": [
+          "thread.started",
+          "turn.started",
+          "item.completed.agent_message",
+          "turn.completed"
+        ],
+        "tools": 0,
+        "usage": {
+          "input_tokens": 8495,
+          "cached_input_tokens": 6656,
+          "cache_write_input_tokens": 0,
+          "output_tokens": 66,
+          "reasoning_output_tokens": 0
+        }
+      }
+    ],
+    "finished": "2026-12-31T08:11:14.519+08:00"
+  },
+  {
+    "blind": "U020",
+    "step": 2,
+    "at": "2026-12-31T08:11:14.521+08:00",
+    "prompt_sha256": "665116300387b3be265a375ed9f90cbd3b42d8dd3a13b0211f3c8c7c0f031ee4",
+    "attempts": [
+      {
+        "elapsed": 12.221,
+        "exit": 0,
+        "events": [
+          "thread.started",
+          "turn.started",
+          "item.completed.agent_message",
+          "turn.completed"
+        ],
+        "tools": 0,
+        "usage": {
+          "input_tokens": 8622,
+          "cached_input_tokens": 6656,
+          "cache_write_input_tokens": 0,
+          "output_tokens": 64,
+          "reasoning_output_tokens": 0
+        }
+      }
+    ],
+    "finished": "2026-12-31T08:11:26.745+08:00"
+  },
+  {
+    "blind": "U021",
+    "step": 1,
+    "at": "2026-12-31T08:09:41.614+08:00",
+    "prompt_sha256": "5c57ff300f29dd7d209f45133043ac2a67c3c5c53580682e12aee3832d53d370",
+    "attempts": [
+      {
+        "elapsed": 11.472,
+        "exit": 0,
+        "events": [
+          "thread.started",
+          "turn.started",
+          "item.completed.agent_message",
+          "turn.completed"
+        ],
+        "tools": 0,
+        "usage": {
+          "input_tokens": 8551,
+          "cached_input_tokens": 0,
+          "cache_write_input_tokens": 0,
+          "output_tokens": 54,
+          "reasoning_output_tokens": 0
+        }
+      }
+    ],
+    "finished": "2026-12-31T08:09:53.091+08:00"
+  },
+  {
+    "blind": "U021",
+    "step": 2,
+    "at": "2026-12-31T08:09:53.095+08:00",
+    "prompt_sha256": "2f952c765a2145674abd596962c9bf35a6c32a01a5acf97e65f1b17f899752e8",
+    "attempts": [
+      {
+        "elapsed": 11.246,
+        "exit": 0,
+        "events": [
+          "thread.started",
+          "turn.started",
+          "item.completed.agent_message",
+          "turn.completed"
+        ],
+        "tools": 0,
+        "usage": {
+          "input_tokens": 8667,
+          "cached_input_tokens": 0,
+          "cache_write_input_tokens": 0,
+          "output_tokens": 62,
+          "reasoning_output_tokens": 0
+        }
+      }
+    ],
+    "finished": "2026-12-31T08:10:04.347+08:00"
+  },
+  {
+    "blind": "U022",
+    "step": 1,
+    "at": "2026-12-31T08:07:15.872+08:00",
+    "prompt_sha256": "6f82e2d4ed90bc16e5f56ca97497c6673e8f3ad16da462b7c07fcdb7df6d7606",
+    "attempts": [
+      {
+        "elapsed": 11.122,
+        "exit": 0,
+        "events": [
+          "thread.started",
+          "turn.started",
+          "item.completed.agent_message",
+          "turn.completed"
+        ],
+        "tools": 0,
+        "usage": {
+          "input_tokens": 7976,
+          "cached_input_tokens": 0,
+          "cache_write_input_tokens": 0,
+          "output_tokens": 49,
+          "reasoning_output_tokens": 0
+        }
+      }
+    ],
+    "finished": "2026-12-31T08:07:26.998+08:00"
+  },
+  {
+    "blind": "U022",
+    "step": 2,
+    "at": "2026-12-31T08:07:26.999+08:00",
+    "prompt_sha256": "7a0886569530bf885dd7a3dbcf952b368a6f90f58d8fbb47152a11ac37ac5808",
+    "attempts": [
+      {
+        "elapsed": 9.152,
+        "exit": 0,
+        "events": [
+          "thread.started",
+          "turn.started",
+          "item.completed.agent_message",
+          "turn.completed"
+        ],
+        "tools": 0,
+        "usage": {
+          "input_tokens": 8086,
+          "cached_input_tokens": 0,
+          "cache_write_input_tokens": 0,
+          "output_tokens": 54,
+          "reasoning_output_tokens": 0
+        }
+      }
+    ],
+    "finished": "2026-12-31T08:07:36.154+08:00"
+  },
+  {
+    "blind": "U023",
+    "step": 1,
+    "at": "2026-12-31T08:06:53.878+08:00",
+    "prompt_sha256": "7512e072e58647fdc4ab403a08052b66a9bb3681e7a7ac133a6ffc1093e2ea01",
+    "attempts": [
+      {
+        "elapsed": 10.382,
+        "exit": 0,
+        "events": [
+          "thread.started",
+          "turn.started",
+          "item.completed.agent_message",
+          "turn.completed"
+        ],
+        "tools": 0,
+        "usage": {
+          "input_tokens": 7987,
+          "cached_input_tokens": 0,
+          "cache_write_input_tokens": 0,
+          "output_tokens": 63,
+          "reasoning_output_tokens": 0
+        }
+      }
+    ],
+    "finished": "2026-12-31T08:07:04.263+08:00"
+  },
+  {
+    "blind": "U023",
+    "step": 2,
+    "at": "2026-12-31T08:07:04.264+08:00",
+    "prompt_sha256": "f3a58502f9b99da3ad95c5c9b18e21b306647f118ea9a67bbc0ddd77ecdee998",
+    "attempts": [
+      {
+        "elapsed": 11.154,
+        "exit": 0,
+        "events": [
+          "thread.started",
+          "turn.started",
+          "item.completed.agent_message",
+          "turn.completed"
+        ],
+        "tools": 0,
+        "usage": {
+          "input_tokens": 8113,
+          "cached_input_tokens": 0,
+          "cache_write_input_tokens": 0,
+          "output_tokens": 73,
+          "reasoning_output_tokens": 0
+        }
+      }
+    ],
+    "finished": "2026-12-31T08:07:15.420+08:00"
+  },
+  {
+    "blind": "U024",
+    "step": 1,
+    "at": "2026-12-31T08:09:18.567+08:00",
+    "prompt_sha256": "57c3dbb916d7ecfc274b0e43a667d8a562f5a76727675386422fbff0bc562098",
+    "attempts": [
+      {
+        "elapsed": 11.905,
+        "exit": 0,
+        "events": [
+          "thread.started",
+          "turn.started",
+          "item.completed.agent_message",
+          "turn.completed"
+        ],
+        "tools": 0,
+        "usage": {
+          "input_tokens": 7971,
+          "cached_input_tokens": 0,
+          "cache_write_input_tokens": 0,
+          "output_tokens": 45,
+          "reasoning_output_tokens": 0
+        }
+      }
+    ],
+    "finished": "2026-12-31T08:09:30.476+08:00"
+  },
+  {
+    "blind": "U024",
+    "step": 2,
+    "at": "2026-12-31T08:09:30.477+08:00",
+    "prompt_sha256": "fa5bbcc33632848773e163aedfd48a98011a709b82fc27a9a3e307078a38b974",
+    "attempts": [
+      {
+        "elapsed": 10.98,
+        "exit": 0,
+        "events": [
+          "thread.started",
+          "turn.started",
+          "item.completed.agent_message",
+          "turn.completed"
+        ],
+        "tools": 0,
+        "usage": {
+          "input_tokens": 8078,
+          "cached_input_tokens": 0,
+          "cache_write_input_tokens": 0,
+          "output_tokens": 64,
+          "reasoning_output_tokens": 0
+        }
+      }
+    ],
+    "finished": "2026-12-31T08:09:41.460+08:00"
+  },
+  {
+    "blind": "U025",
+    "step": 1,
+    "at": "2026-12-31T08:10:05.367+08:00",
+    "prompt_sha256": "0c0baeef08a1b3e158db42ceac9a409441c55627d25a4553386c49da04fcdd89",
+    "attempts": [
+      {
+        "elapsed": 11.845,
+        "exit": 0,
+        "events": [
+          "thread.started",
+          "turn.started",
+          "item.completed.agent_message",
+          "turn.completed"
+        ],
+        "tools": 0,
+        "usage": {
+          "input_tokens": 8005,
+          "cached_input_tokens": 0,
+          "cache_write_input_tokens": 0,
+          "output_tokens": 45,
+          "reasoning_output_tokens": 0
+        }
+      }
+    ],
+    "finished": "2026-12-31T08:10:17.215+08:00"
+  },
+  {
+    "blind": "U026",
+    "step": 1,
+    "at": "2026-12-31T08:07:47.665+08:00",
+    "prompt_sha256": "a6a66057cabf8c0a8ef4939b39642058a39824cdd387f628b70136d52eabc08a",
+    "attempts": [
+      {
+        "elapsed": 11.695,
+        "exit": 0,
+        "events": [
+          "thread.started",
+          "turn.started",
+          "item.completed.agent_message",
+          "turn.completed"
+        ],
+        "tools": 0,
+        "usage": {
+          "input_tokens": 8024,
+          "cached_input_tokens": 0,
+          "cache_write_input_tokens": 0,
+          "output_tokens": 51,
+          "reasoning_output_tokens": 0
+        }
+      }
+    ],
+    "finished": "2026-12-31T08:07:59.362+08:00"
+  },
+  {
+    "blind": "U026",
+    "step": 2,
+    "at": "2026-12-31T08:07:59.364+08:00",
+    "prompt_sha256": "9bd9fca9b1f2c1f49668faac5a0431136068b39f8dab955ae05232028399d4a6",
+    "attempts": [
+      {
+        "elapsed": 9.324,
+        "exit": 0,
+        "events": [
+          "thread.started",
+          "turn.started",
+          "item.completed.agent_message",
+          "turn.completed"
+        ],
+        "tools": 0,
+        "usage": {
+          "input_tokens": 8133,
+          "cached_input_tokens": 0,
+          "cache_write_input_tokens": 0,
+          "output_tokens": 53,
+          "reasoning_output_tokens": 0
+        }
+      }
+    ],
+    "finished": "2026-12-31T08:08:08.691+08:00"
+  },
+  {
+    "blind": "U027",
+    "step": 1,
+    "at": "2026-12-31T08:14:02.475+08:00",
+    "prompt_sha256": "4546a6c4d5d2450b1efd7528597586044f3bcf3d391cb4bd32de7e4f3113e9bd",
+    "attempts": [
+      {
+        "elapsed": 27.577,
+        "exit": 0,
+        "events": [
+          "thread.started",
+          "turn.started",
+          "item.completed.agent_message",
+          "turn.completed"
+        ],
+        "tools": 0,
+        "usage": {
+          "input_tokens": 8464,
+          "cached_input_tokens": 6656,
+          "cache_write_input_tokens": 0,
+          "output_tokens": 62,
+          "reasoning_output_tokens": 0
+        }
+      }
+    ],
+    "finished": "2026-12-31T08:14:30.057+08:00"
+  },
+  {
+    "blind": "U028",
+    "step": 1,
+    "at": "2026-12-31T08:13:31.108+08:00",
+    "prompt_sha256": "139b77836b6905c72abd5a069d0c5bbddb98cd5391300ed1d5f81f5db409ef76",
+    "attempts": [
+      {
+        "elapsed": 11.964,
+        "exit": 0,
+        "events": [
+          "thread.started",
+          "turn.started",
+          "item.completed.agent_message",
+          "turn.completed"
+        ],
+        "tools": 0,
+        "usage": {
+          "input_tokens": 8517,
+          "cached_input_tokens": 0,
+          "cache_write_input_tokens": 0,
+          "output_tokens": 60,
+          "reasoning_output_tokens": 0
+        }
+      }
+    ],
+    "finished": "2026-12-31T08:13:43.075+08:00"
+  },
+  {
+    "blind": "U028",
+    "step": 2,
+    "at": "2026-12-31T08:13:43.076+08:00",
+    "prompt_sha256": "8c91b973abc1375322e1d68b547a1e66c16894e4cabe9bdd42852cea82337a4f",
+    "attempts": [
+      {
+        "elapsed": 16.95,
+        "exit": 0,
+        "events": [
+          "thread.started",
+          "turn.started",
+          "item.completed.agent_message",
+          "turn.completed"
+        ],
+        "tools": 0,
+        "usage": {
+          "input_tokens": 8626,
+          "cached_input_tokens": 0,
+          "cache_write_input_tokens": 0,
+          "output_tokens": 61,
+          "reasoning_output_tokens": 0
+        }
+      }
+    ],
+    "finished": "2026-12-31T08:14:00.028+08:00"
+  },
+  {
+    "blind": "U029",
+    "step": 1,
+    "at": "2026-12-31T08:11:27.460+08:00",
+    "prompt_sha256": "d834b6f0ebd810325f256a9da15c84644250277de742347491a1cf1fb1608ed3",
+    "attempts": [
+      {
+        "elapsed": 12.867,
+        "exit": 0,
+        "events": [
+          "thread.started",
+          "turn.started",
+          "item.completed.agent_message",
+          "turn.completed"
+        ],
+        "tools": 0,
+        "usage": {
+          "input_tokens": 7978,
+          "cached_input_tokens": 0,
+          "cache_write_input_tokens": 0,
+          "output_tokens": 53,
+          "reasoning_output_tokens": 0
+        }
+      }
+    ],
+    "finished": "2026-12-31T08:11:40.332+08:00"
+  },
+  {
+    "blind": "U029",
+    "step": 2,
+    "at": "2026-12-31T08:11:40.338+08:00",
+    "prompt_sha256": "4b48bcab5a44d4386c67a2a1f75876c42632a668b3bd2cfac457b0cdc18d16ea",
+    "attempts": [
+      {
+        "elapsed": 13.101,
+        "exit": 0,
+        "events": [
+          "thread.started",
+          "turn.started",
+          "item.completed.agent_message",
+          "turn.completed"
+        ],
+        "tools": 0,
+        "usage": {
+          "input_tokens": 8090,
+          "cached_input_tokens": 0,
+          "cache_write_input_tokens": 0,
+          "output_tokens": 63,
+          "reasoning_output_tokens": 0
+        }
+      }
+    ],
+    "finished": "2026-12-31T08:11:53.450+08:00"
+  },
+  {
+    "blind": "U030",
+    "step": 1,
+    "at": "2026-12-31T08:07:47.665+08:00",
+    "prompt_sha256": "8d4b44f871f4a6d4fccc884959508a62192be74dff2d3529bd0a1ee9d0df063a",
+    "attempts": [
+      {
+        "elapsed": 13.369,
+        "exit": 0,
+        "events": [
+          "thread.started",
+          "turn.started",
+          "item.completed.agent_message",
+          "turn.completed"
+        ],
+        "tools": 0,
+        "usage": {
+          "input_tokens": 8450,
+          "cached_input_tokens": 0,
+          "cache_write_input_tokens": 0,
+          "output_tokens": 49,
+          "reasoning_output_tokens": 0
+        }
+      }
+    ],
+    "finished": "2026-12-31T08:08:01.038+08:00"
+  },
+  {
+    "blind": "U030",
+    "step": 2,
+    "at": "2026-12-31T08:08:01.039+08:00",
+    "prompt_sha256": "5403a22716db002b996e5ec45d7effb6fb10b60e82b64eaa7052d688ca9f22fa",
+    "attempts": [
+      {
+        "elapsed": 9.61,
+        "exit": 0,
+        "events": [
+          "thread.started",
+          "turn.started",
+          "item.completed.agent_message",
+          "turn.completed"
+        ],
+        "tools": 0,
+        "usage": {
+          "input_tokens": 8559,
+          "cached_input_tokens": 0,
+          "cache_write_input_tokens": 0,
+          "output_tokens": 56,
+          "reasoning_output_tokens": 0
+        }
+      }
+    ],
+    "finished": "2026-12-31T08:08:10.652+08:00"
+  },
+  {
+    "blind": "U031",
+    "step": 1,
+    "at": "2026-12-31T08:10:17.277+08:00",
+    "prompt_sha256": "3da18d795569738bc3740775522a38b9979e99f0336e9fb334f4a55dd9866cf8",
+    "attempts": [
+      {
+        "elapsed": 10.967,
+        "exit": 0,
+        "events": [
+          "thread.started",
+          "turn.started",
+          "item.completed.agent_message",
+          "turn.completed"
+        ],
+        "tools": 0,
+        "usage": {
+          "input_tokens": 8519,
+          "cached_input_tokens": 0,
+          "cache_write_input_tokens": 0,
+          "output_tokens": 79,
+          "reasoning_output_tokens": 26
+        }
+      }
+    ],
+    "finished": "2026-12-31T08:10:28.251+08:00"
+  },
+  {
+    "blind": "U031",
+    "step": 2,
+    "at": "2026-12-31T08:10:28.259+08:00",
+    "prompt_sha256": "2e550b5fb22ea278f0142ef0905520f120b2226926029b342ad86f703e36a1e3",
+    "attempts": [
+      {
+        "elapsed": 9.741,
+        "exit": 0,
+        "events": [
+          "thread.started",
+          "turn.started",
+          "item.completed.agent_message",
+          "turn.completed"
+        ],
+        "tools": 0,
+        "usage": {
+          "input_tokens": 8640,
+          "cached_input_tokens": 0,
+          "cache_write_input_tokens": 0,
+          "output_tokens": 60,
+          "reasoning_output_tokens": 0
+        }
+      }
+    ],
+    "finished": "2026-12-31T08:10:38.005+08:00"
+  },
+  {
+    "blind": "U032",
+    "step": 1,
+    "at": "2026-12-31T08:10:05.367+08:00",
+    "prompt_sha256": "8d2aaa13401c52e3e6c8d4e17793652c99e279cda063dfcac586a276c9fe438a",
+    "attempts": [
+      {
+        "elapsed": 11.216,
+        "exit": 0,
+        "events": [
+          "thread.started",
+          "turn.started",
+          "item.completed.agent_message",
+          "turn.completed"
+        ],
+        "tools": 0,
+        "usage": {
+          "input_tokens": 8431,
+          "cached_input_tokens": 0,
+          "cache_write_input_tokens": 0,
+          "output_tokens": 48,
+          "reasoning_output_tokens": 0
+        }
+      }
+    ],
+    "finished": "2026-12-31T08:10:16.591+08:00"
+  },
+  {
+    "blind": "U033",
+    "step": 1,
+    "at": "2026-12-31T08:10:17.277+08:00",
+    "prompt_sha256": "131d88c15963b2e8d38a769db22b0b826bf12b6d3f3cf9d2c5efb403ad808cae",
+    "attempts": [
+      {
+        "elapsed": 10.677,
+        "exit": 0,
+        "events": [
+          "thread.started",
+          "turn.started",
+          "item.completed.agent_message",
+          "turn.completed"
+        ],
+        "tools": 0,
+        "usage": {
+          "input_tokens": 8106,
+          "cached_input_tokens": 0,
+          "cache_write_input_tokens": 0,
+          "output_tokens": 77,
+          "reasoning_output_tokens": 8
+        }
+      }
+    ],
+    "finished": "2026-12-31T08:10:27.957+08:00"
+  },
+  {
+    "blind": "U033",
+    "step": 2,
+    "at": "2026-12-31T08:10:27.959+08:00",
+    "prompt_sha256": "9ebeefd7a8261e6ab01e865655676c5c8b7c6b1aa5527df51ed652f0540a045d",
+    "attempts": [
+      {
+        "elapsed": 10.121,
+        "exit": 0,
+        "events": [
+          "thread.started",
+          "turn.started",
+          "item.completed.agent_message",
+          "turn.completed"
+        ],
+        "tools": 0,
+        "usage": {
+          "input_tokens": 8245,
+          "cached_input_tokens": 6656,
+          "cache_write_input_tokens": 0,
+          "output_tokens": 60,
+          "reasoning_output_tokens": 0
+        }
+      }
+    ],
+    "finished": "2026-12-31T08:10:38.082+08:00"
+  },
+  {
+    "blind": "U034",
+    "step": 1,
+    "at": "2026-12-31T08:10:39.858+08:00",
+    "prompt_sha256": "b114cc0242617d0c8e74b31c1f156919dc6c683932c429a6a1376213afe7c2e6",
+    "attempts": [
+      {
+        "elapsed": 10.348,
+        "exit": 0,
+        "events": [
+          "thread.started",
+          "turn.started",
+          "item.completed.agent_message",
+          "turn.completed"
+        ],
+        "tools": 0,
+        "usage": {
+          "input_tokens": 8032,
+          "cached_input_tokens": 0,
+          "cache_write_input_tokens": 0,
+          "output_tokens": 46,
+          "reasoning_output_tokens": 0
+        }
+      }
+    ],
+    "finished": "2026-12-31T08:10:50.210+08:00"
+  },
+  {
+    "blind": "U034",
+    "step": 2,
+    "at": "2026-12-31T08:10:50.211+08:00",
+    "prompt_sha256": "0d45e7eb89f018086507d7d5e168d14cbc60561a5a1f347dae051d92fb7260aa",
+    "attempts": [
+      {
+        "elapsed": 9.667,
+        "exit": 0,
+        "events": [
+          "thread.started",
+          "turn.started",
+          "item.completed.agent_message",
+          "turn.completed"
+        ],
+        "tools": 0,
+        "usage": {
+          "input_tokens": 8148,
+          "cached_input_tokens": 0,
+          "cache_write_input_tokens": 0,
+          "output_tokens": 54,
+          "reasoning_output_tokens": 0
+        }
+      }
+    ],
+    "finished": "2026-12-31T08:10:59.880+08:00"
+  },
+  {
+    "blind": "U035",
+    "step": 1,
+    "at": "2026-12-31T08:08:37.913+08:00",
+    "prompt_sha256": "7ab8bf54b6eb2dcab8d479f039e1d975aaa12f5fa3f3abbd7b5fb441e162d7ef",
+    "attempts": [
+      {
+        "elapsed": 15.398,
+        "exit": 0,
+        "events": [
+          "thread.started",
+          "turn.started",
+          "item.completed.agent_message",
+          "turn.completed"
+        ],
+        "tools": 0,
+        "usage": {
+          "input_tokens": 8437,
+          "cached_input_tokens": 0,
+          "cache_write_input_tokens": 0,
+          "output_tokens": 50,
+          "reasoning_output_tokens": 0
+        }
+      }
+    ],
+    "finished": "2026-12-31T08:08:53.314+08:00"
+  },
+  {
+    "blind": "U036",
+    "step": 1,
+    "at": "2026-12-31T08:07:36.514+08:00",
+    "prompt_sha256": "a8eb6bd1fd171a66e337e2f9631cfcbe2799b350a42dbaa5f2a712693e41a252",
+    "attempts": [
+      {
+        "elapsed": 11.071,
+        "exit": 0,
+        "events": [
+          "thread.started",
+          "turn.started",
+          "item.completed.agent_message",
+          "turn.completed"
+        ],
+        "tools": 0,
+        "usage": {
+          "input_tokens": 8530,
+          "cached_input_tokens": 0,
+          "cache_write_input_tokens": 0,
+          "output_tokens": 50,
+          "reasoning_output_tokens": 0
+        }
+      }
+    ],
+    "finished": "2026-12-31T08:07:47.588+08:00"
+  },
+  {
+    "blind": "U037",
+    "step": 1,
+    "at": "2026-12-31T08:07:36.513+08:00",
+    "prompt_sha256": "8b8d89de4ebea2c09990d3c90da7766699ff670f381c918364a215a2aa5f4af2",
+    "attempts": [
+      {
+        "elapsed": 10.87,
+        "exit": 0,
+        "events": [
+          "thread.started",
+          "turn.started",
+          "item.completed.agent_message",
+          "turn.completed"
+        ],
+        "tools": 0,
+        "usage": {
+          "input_tokens": 8449,
+          "cached_input_tokens": 0,
+          "cache_write_input_tokens": 0,
+          "output_tokens": 52,
+          "reasoning_output_tokens": 0
+        }
+      }
+    ],
+    "finished": "2026-12-31T08:07:47.387+08:00"
+  },
+  {
+    "blind": "U038",
+    "step": 1,
+    "at": "2026-12-31T08:12:38.838+08:00",
+    "prompt_sha256": "17aba9e06a106f59d0a3bb1558231b173de4c0dbd961ed8150561af5e1f9b813",
+    "attempts": [
+      {
+        "elapsed": 11.866,
+        "exit": 0,
+        "events": [
+          "thread.started",
+          "turn.started",
+          "item.completed.agent_message",
+          "turn.completed"
+        ],
+        "tools": 0,
+        "usage": {
+          "input_tokens": 8031,
+          "cached_input_tokens": 0,
+          "cache_write_input_tokens": 0,
+          "output_tokens": 39,
+          "reasoning_output_tokens": 0
+        }
+      }
+    ],
+    "finished": "2026-12-31T08:12:50.707+08:00"
+  },
+  {
+    "blind": "U038",
+    "step": 2,
+    "at": "2026-12-31T08:12:50.709+08:00",
+    "prompt_sha256": "cf40ded8520e091004cb8b3a6e8d652bfda02a653dd3a1f99f7324140bdd4405",
+    "attempts": [
+      {
+        "elapsed": 34.565,
+        "exit": 0,
+        "events": [
+          "thread.started",
+          "turn.started",
+          "item.completed.agent_message",
+          "turn.completed"
+        ],
+        "tools": 0,
+        "usage": {
+          "input_tokens": 8133,
+          "cached_input_tokens": 6656,
+          "cache_write_input_tokens": 0,
+          "output_tokens": 53,
+          "reasoning_output_tokens": 0
+        }
+      }
+    ],
+    "finished": "2026-12-31T08:13:25.277+08:00"
+  },
+  {
+    "blind": "U039",
+    "step": 1,
+    "at": "2026-12-31T08:11:27.462+08:00",
+    "prompt_sha256": "5c10d79949e8cdcec7a58c7bf45d1f62320bc609700d071579510f653de15b3d",
+    "attempts": [
+      {
+        "elapsed": 11.847,
+        "exit": 0,
+        "events": [
+          "thread.started",
+          "turn.started",
+          "item.completed.agent_message",
+          "turn.completed"
+        ],
+        "tools": 0,
+        "usage": {
+          "input_tokens": 8553,
+          "cached_input_tokens": 0,
+          "cache_write_input_tokens": 0,
+          "output_tokens": 52,
+          "reasoning_output_tokens": 0
+        }
+      }
+    ],
+    "finished": "2026-12-31T08:11:39.314+08:00"
+  },
+  {
+    "blind": "U039",
+    "step": 2,
+    "at": "2026-12-31T08:11:39.315+08:00",
+    "prompt_sha256": "39ef170f6c60d3c8a3b1c2947fd168af9281304e43295e1dba25230d0ea52b61",
+    "attempts": [
+      {
+        "elapsed": 10.708,
+        "exit": 0,
+        "events": [
+          "thread.started",
+          "turn.started",
+          "item.completed.agent_message",
+          "turn.completed"
+        ],
+        "tools": 0,
+        "usage": {
+          "input_tokens": 8660,
+          "cached_input_tokens": 0,
+          "cache_write_input_tokens": 0,
+          "output_tokens": 59,
+          "reasoning_output_tokens": 0
+        }
+      }
+    ],
+    "finished": "2026-12-31T08:11:50.026+08:00"
+  },
+  {
+    "blind": "U040",
+    "step": 1,
+    "at": "2026-12-31T08:08:37.914+08:00",
+    "prompt_sha256": "2552d36367f007601372752aedec7303c146ee4797df2f95597a1f724f53e5d5",
+    "attempts": [
+      {
+        "elapsed": 14.073,
+        "exit": 0,
+        "events": [
+          "thread.started",
+          "turn.started",
+          "item.completed.agent_message",
+          "turn.completed"
+        ],
+        "tools": 0,
+        "usage": {
+          "input_tokens": 8497,
+          "cached_input_tokens": 0,
+          "cache_write_input_tokens": 0,
+          "output_tokens": 49,
+          "reasoning_output_tokens": 0
+        }
+      }
+    ],
+    "finished": "2026-12-31T08:08:51.991+08:00"
+  },
+  {
+    "blind": "U041",
+    "step": 1,
+    "at": "2026-12-31T08:12:16.749+08:00",
+    "prompt_sha256": "918298c1e15f0bf4e7988a4f331ceb3db15fe6c9c5e4c395ed9bafd1c02e4956",
+    "attempts": [
+      {
+        "elapsed": 20.116,
+        "exit": 0,
+        "events": [
+          "thread.started",
+          "turn.started",
+          "item.completed.agent_message",
+          "turn.completed"
+        ],
+        "tools": 0,
+        "usage": {
+          "input_tokens": 8026,
+          "cached_input_tokens": 0,
+          "cache_write_input_tokens": 0,
+          "output_tokens": 47,
+          "reasoning_output_tokens": 0
+        }
+      }
+    ],
+    "finished": "2026-12-31T08:12:36.868+08:00"
+  },
+  {
+    "blind": "U042",
+    "step": 1,
+    "at": "2026-12-31T08:10:05.364+08:00",
+    "prompt_sha256": "52dd26e2e3ea4a40c911dfa37d5d86b6d657b2cd60c7a68d126f1b8333d23369",
+    "attempts": [
+      {
+        "elapsed": 11.008,
+        "exit": 0,
+        "events": [
+          "thread.started",
+          "turn.started",
+          "item.completed.agent_message",
+          "turn.completed"
+        ],
+        "tools": 0,
+        "usage": {
+          "input_tokens": 7937,
+          "cached_input_tokens": 0,
+          "cache_write_input_tokens": 0,
+          "output_tokens": 48,
+          "reasoning_output_tokens": 0
+        }
+      }
+    ],
+    "finished": "2026-12-31T08:10:16.377+08:00"
+  },
+  {
+    "blind": "U043",
+    "step": 1,
+    "at": "2026-12-31T08:10:39.857+08:00",
+    "prompt_sha256": "5766682b98e935bf78ad148947dd7099ca7d536b6ce5db4d3e63570b99a8e57d",
+    "attempts": [
+      {
+        "elapsed": 11.28,
+        "exit": 0,
+        "events": [
+          "thread.started",
+          "turn.started",
+          "item.completed.agent_message",
+          "turn.completed"
+        ],
+        "tools": 0,
+        "usage": {
+          "input_tokens": 7974,
+          "cached_input_tokens": 0,
+          "cache_write_input_tokens": 0,
+          "output_tokens": 48,
+          "reasoning_output_tokens": 0
+        }
+      }
+    ],
+    "finished": "2026-12-31T08:10:51.140+08:00"
+  },
+  {
+    "blind": "U043",
+    "step": 2,
+    "at": "2026-12-31T08:10:51.141+08:00",
+    "prompt_sha256": "b29f51a1ba75419b91584fc621bca0f420c3f0bbfea81dbfcdb7e546eaf7ff1e",
+    "attempts": [
+      {
+        "elapsed": 9.58,
+        "exit": 0,
+        "events": [
+          "thread.started",
+          "turn.started",
+          "item.completed.agent_message",
+          "turn.completed"
+        ],
+        "tools": 0,
+        "usage": {
+          "input_tokens": 8086,
+          "cached_input_tokens": 0,
+          "cache_write_input_tokens": 0,
+          "output_tokens": 59,
+          "reasoning_output_tokens": 0
+        }
+      }
+    ],
+    "finished": "2026-12-31T08:11:00.724+08:00"
+  },
+  {
+    "blind": "U044",
+    "step": 1,
+    "at": "2026-12-31T08:09:18.569+08:00",
+    "prompt_sha256": "6bd76b7d9a701659cdea6c11bfc91079567954bddadca05e652a9b40cd7addb4",
+    "attempts": [
+      {
+        "elapsed": 10.881,
+        "exit": 0,
+        "events": [
+          "thread.started",
+          "turn.started",
+          "item.completed.agent_message",
+          "turn.completed"
+        ],
+        "tools": 0,
+        "usage": {
+          "input_tokens": 8457,
+          "cached_input_tokens": 0,
+          "cache_write_input_tokens": 0,
+          "output_tokens": 48,
+          "reasoning_output_tokens": 0
+        }
+      }
+    ],
+    "finished": "2026-12-31T08:09:29.455+08:00"
+  },
+  {
+    "blind": "U044",
+    "step": 2,
+    "at": "2026-12-31T08:09:29.457+08:00",
+    "prompt_sha256": "4daa7375200fe5b16c14d4cdfb0e83addcc9f306d82bedd8f70335306fc62431",
+    "attempts": [
+      {
+        "elapsed": 11.28,
+        "exit": 0,
+        "events": [
+          "thread.started",
+          "turn.started",
+          "item.completed.agent_message",
+          "turn.completed"
+        ],
+        "tools": 0,
+        "usage": {
+          "input_tokens": 8569,
+          "cached_input_tokens": 0,
+          "cache_write_input_tokens": 0,
+          "output_tokens": 61,
+          "reasoning_output_tokens": 0
+        }
+      }
+    ],
+    "finished": "2026-12-31T08:09:40.740+08:00"
+  },
+  {
+    "blind": "U045",
+    "step": 1,
+    "at": "2026-12-31T08:07:15.872+08:00",
+    "prompt_sha256": "fc1730c1cb8ac07cca5e7d308d8d6b37e5799cd8c44abd3ec40b0412e4cb92a2",
+    "attempts": [
+      {
+        "elapsed": 10.356,
+        "exit": 0,
+        "events": [
+          "thread.started",
+          "turn.started",
+          "item.completed.agent_message",
+          "turn.completed"
+        ],
+        "tools": 0,
+        "usage": {
+          "input_tokens": 8034,
+          "cached_input_tokens": 0,
+          "cache_write_input_tokens": 0,
+          "output_tokens": 56,
+          "reasoning_output_tokens": 0
+        }
+      }
+    ],
+    "finished": "2026-12-31T08:07:26.232+08:00"
+  },
+  {
+    "blind": "U045",
+    "step": 2,
+    "at": "2026-12-31T08:07:26.234+08:00",
+    "prompt_sha256": "ed0260c7e42b2fad4f777c3cd5378d25bb3b38e8bbdf1378a33425b03972ad40",
+    "attempts": [
+      {
+        "elapsed": 9.494,
+        "exit": 0,
+        "events": [
+          "thread.started",
+          "turn.started",
+          "item.completed.agent_message",
+          "turn.completed"
+        ],
+        "tools": 0,
+        "usage": {
+          "input_tokens": 8155,
+          "cached_input_tokens": 0,
+          "cache_write_input_tokens": 0,
+          "output_tokens": 60,
+          "reasoning_output_tokens": 0
+        }
+      }
+    ],
+    "finished": "2026-12-31T08:07:35.730+08:00"
+  },
+  {
+    "blind": "U046",
+    "step": 1,
+    "at": "2026-12-31T08:11:27.462+08:00",
+    "prompt_sha256": "e49bd8122a8451a3ec464a78b56b3062f32df8716fb45fede1348b21eb79f271",
+    "attempts": [
+      {
+        "elapsed": 12.031,
+        "exit": 0,
+        "events": [
+          "thread.started",
+          "turn.started",
+          "item.completed.agent_message",
+          "turn.completed"
+        ],
+        "tools": 0,
+        "usage": {
+          "input_tokens": 8061,
+          "cached_input_tokens": 0,
+          "cache_write_input_tokens": 0,
+          "output_tokens": 49,
+          "reasoning_output_tokens": 0
+        }
+      }
+    ],
+    "finished": "2026-12-31T08:11:39.498+08:00"
+  },
+  {
+    "blind": "U046",
+    "step": 2,
+    "at": "2026-12-31T08:11:39.501+08:00",
+    "prompt_sha256": "c1c6f3a6cda062bbca7a34717bd501435f00a21291e1bfce10b7745dbad6eeaf",
+    "attempts": [
+      {
+        "elapsed": 11.04,
+        "exit": 0,
+        "events": [
+          "thread.started",
+          "turn.started",
+          "item.completed.agent_message",
+          "turn.completed"
+        ],
+        "tools": 0,
+        "usage": {
+          "input_tokens": 8167,
+          "cached_input_tokens": 0,
+          "cache_write_input_tokens": 0,
+          "output_tokens": 58,
+          "reasoning_output_tokens": 0
+        }
+      }
+    ],
+    "finished": "2026-12-31T08:11:50.544+08:00"
+  },
+  {
+    "blind": "U047",
+    "step": 1,
+    "at": "2026-12-31T08:09:41.614+08:00",
+    "prompt_sha256": "62d2ba26cba5b54ce5924358d28a597b603bdf1796de9e443de8e7adfcd7d776",
+    "attempts": [
+      {
+        "elapsed": 12.358,
+        "exit": 0,
+        "events": [
+          "thread.started",
+          "turn.started",
+          "item.completed.agent_message",
+          "turn.completed"
+        ],
+        "tools": 0,
+        "usage": {
+          "input_tokens": 8061,
+          "cached_input_tokens": 0,
+          "cache_write_input_tokens": 0,
+          "output_tokens": 47,
+          "reasoning_output_tokens": 0
+        }
+      }
+    ],
+    "finished": "2026-12-31T08:09:53.974+08:00"
+  },
+  {
+    "blind": "U047",
+    "step": 2,
+    "at": "2026-12-31T08:09:53.976+08:00",
+    "prompt_sha256": "de36b3640c77174eff02b784eb065d4a1a3acb9c348e0b91ce558ea7d1288b32",
+    "attempts": [
+      {
+        "elapsed": 11.285,
+        "exit": 0,
+        "events": [
+          "thread.started",
+          "turn.started",
+          "item.completed.agent_message",
+          "turn.completed"
+        ],
+        "tools": 0,
+        "usage": {
+          "input_tokens": 8172,
+          "cached_input_tokens": 6656,
+          "cache_write_input_tokens": 0,
+          "output_tokens": 55,
+          "reasoning_output_tokens": 0
+        }
+      }
+    ],
+    "finished": "2026-12-31T08:10:05.265+08:00"
+  },
+  {
+    "blind": "U048",
+    "step": 1,
+    "at": "2026-12-31T08:12:16.750+08:00",
+    "prompt_sha256": "e0ff6d8a33b71b9c80bf6cf4e7ac2306f70edeff6ebb268377100aaeb6a8d139",
+    "attempts": [
+      {
+        "elapsed": 22.031,
+        "exit": 0,
+        "events": [
+          "thread.started",
+          "turn.started",
+          "item.completed.agent_message",
+          "turn.completed"
+        ],
+        "tools": 0,
+        "usage": {
+          "input_tokens": 8446,
+          "cached_input_tokens": 0,
+          "cache_write_input_tokens": 0,
+          "output_tokens": 49,
+          "reasoning_output_tokens": 0
+        }
+      }
+    ],
+    "finished": "2026-12-31T08:12:38.787+08:00"
+  },
+  {
+    "blind": "U049",
+    "step": 1,
+    "at": "2026-12-31T08:14:30.106+08:00",
+    "prompt_sha256": "d91d482b2b29d65d3c4e20be31332ce9e0e16a64df578bafd5f274c646e0931c",
+    "attempts": [
+      {
+        "elapsed": 16.718,
+        "exit": 0,
+        "events": [
+          "thread.started",
+          "turn.started",
+          "item.completed.agent_message",
+          "turn.completed"
+        ],
+        "tools": 0,
+        "usage": {
+          "input_tokens": 8471,
+          "cached_input_tokens": 0,
+          "cache_write_input_tokens": 0,
+          "output_tokens": 53,
+          "reasoning_output_tokens": 0
+        }
+      }
+    ],
+    "finished": "2026-12-31T08:14:46.828+08:00"
+  },
+  {
+    "blind": "U049",
+    "step": 2,
+    "at": "2026-12-31T08:14:46.830+08:00",
+    "prompt_sha256": "b71e4109f68967ea027a810303017a9e34e20c103b3b3a04cbdc387f0f7fb010",
+    "attempts": [
+      {
+        "elapsed": 22.646,
+        "exit": 0,
+        "events": [
+          "thread.started",
+          "turn.started",
+          "item.completed.agent_message",
+          "turn.completed"
+        ],
+        "tools": 0,
+        "usage": {
+          "input_tokens": 8586,
+          "cached_input_tokens": 0,
+          "cache_write_input_tokens": 0,
+          "output_tokens": 51,
+          "reasoning_output_tokens": 0
+        }
+      }
+    ],
+    "finished": "2026-12-31T08:15:09.479+08:00"
+  },
+  {
+    "blind": "U050",
+    "step": 1,
+    "at": "2026-12-31T08:14:30.104+08:00",
+    "prompt_sha256": "a4f3ad4f93145651bf345a4b32e6692673851faaba348d64ffeb8188dc023689",
+    "attempts": [
+      {
+        "elapsed": 16.577,
+        "exit": 0,
+        "events": [
+          "thread.started",
+          "turn.started",
+          "item.completed.agent_message",
+          "turn.completed"
+        ],
+        "tools": 0,
+        "usage": {
+          "input_tokens": 7981,
+          "cached_input_tokens": 0,
+          "cache_write_input_tokens": 0,
+          "output_tokens": 42,
+          "reasoning_output_tokens": 0
+        }
+      }
+    ],
+    "finished": "2026-12-31T08:14:46.685+08:00"
+  },
+  {
+    "blind": "U050",
+    "step": 2,
+    "at": "2026-12-31T08:14:46.686+08:00",
+    "prompt_sha256": "d11dcb4ae967f5c470013fbcdf9fea692c36924890e0343ef4b6d96b9d3f18c5",
+    "attempts": [
+      {
+        "elapsed": 17.075,
+        "exit": 0,
+        "events": [
+          "thread.started",
+          "turn.started",
+          "item.completed.agent_message",
+          "turn.completed"
+        ],
+        "tools": 0,
+        "usage": {
+          "input_tokens": 8087,
+          "cached_input_tokens": 0,
+          "cache_write_input_tokens": 0,
+          "output_tokens": 53,
+          "reasoning_output_tokens": 0
+        }
+      }
+    ],
+    "finished": "2026-12-31T08:15:03.764+08:00"
+  },
+  {
+    "blind": "U051",
+    "step": 1,
+    "at": "2026-12-31T08:14:30.106+08:00",
+    "prompt_sha256": "9e2b04c8b504a073f0e5c77d4cbfdcb1df648c2fc6882fb9233752568ebf043d",
+    "attempts": [
+      {
+        "elapsed": 12.971,
+        "exit": 0,
+        "events": [
+          "thread.started",
+          "turn.started",
+          "item.completed.agent_message",
+          "turn.completed"
+        ],
+        "tools": 0,
+        "usage": {
+          "input_tokens": 8539,
+          "cached_input_tokens": 6656,
+          "cache_write_input_tokens": 0,
+          "output_tokens": 46,
+          "reasoning_output_tokens": 0
+        }
+      }
+    ],
+    "finished": "2026-12-31T08:14:43.079+08:00"
+  },
+  {
+    "blind": "U051",
+    "step": 2,
+    "at": "2026-12-31T08:14:43.081+08:00",
+    "prompt_sha256": "3025272a0222c30447c8b31c1b0e7eb5b6af1cfcecacfe19aee696183a7caae6",
+    "attempts": [
+      {
+        "elapsed": 16.955,
+        "exit": 0,
+        "events": [
+          "thread.started",
+          "turn.started",
+          "item.completed.agent_message",
+          "turn.completed"
+        ],
+        "tools": 0,
+        "usage": {
+          "input_tokens": 8645,
+          "cached_input_tokens": 6656,
+          "cache_write_input_tokens": 0,
+          "output_tokens": 53,
+          "reasoning_output_tokens": 0
+        }
+      }
+    ],
+    "finished": "2026-12-31T08:15:00.039+08:00"
+  },
+  {
+    "blind": "U052",
+    "step": 1,
+    "at": "2026-12-31T08:09:18.569+08:00",
+    "prompt_sha256": "433bc674957c27df7d67add529a46ab5f089dc5ecde759d3bbe849e050276964",
+    "attempts": [
+      {
+        "elapsed": 11.007,
+        "exit": 0,
+        "events": [
+          "thread.started",
+          "turn.started",
+          "item.completed.agent_message",
+          "turn.completed"
+        ],
+        "tools": 0,
+        "usage": {
+          "input_tokens": 8519,
+          "cached_input_tokens": 0,
+          "cache_write_input_tokens": 0,
+          "output_tokens": 54,
+          "reasoning_output_tokens": 0
+        }
+      }
+    ],
+    "finished": "2026-12-31T08:09:29.580+08:00"
+  },
+  {
+    "blind": "U052",
+    "step": 2,
+    "at": "2026-12-31T08:09:29.582+08:00",
+    "prompt_sha256": "b35b1a9c47a7dd75257a3a82d7b694999d57f98d9247bed22eeeaf7c94194b67",
+    "attempts": [
+      {
+        "elapsed": 11.968,
+        "exit": 0,
+        "events": [
+          "thread.started",
+          "turn.started",
+          "item.completed.agent_message",
+          "turn.completed"
+        ],
+        "tools": 0,
+        "usage": {
+          "input_tokens": 8637,
+          "cached_input_tokens": 0,
+          "cache_write_input_tokens": 0,
+          "output_tokens": 66,
+          "reasoning_output_tokens": 0
+        }
+      }
+    ],
+    "finished": "2026-12-31T08:09:41.553+08:00"
+  },
+  {
+    "blind": "U053",
+    "step": 1,
+    "at": "2026-12-31T08:11:01.125+08:00",
+    "prompt_sha256": "231b81d675c4963830a2eebe43dddc520fbe08d651f90b7b59ba6dabee65d368",
+    "attempts": [
+      {
+        "elapsed": 13.635,
+        "exit": 0,
+        "events": [
+          "thread.started",
+          "turn.started",
+          "item.completed.agent_message",
+          "turn.completed"
+        ],
+        "tools": 0,
+        "usage": {
+          "input_tokens": 8001,
+          "cached_input_tokens": 0,
+          "cache_write_input_tokens": 0,
+          "output_tokens": 64,
+          "reasoning_output_tokens": 0
+        }
+      }
+    ],
+    "finished": "2026-12-31T08:11:14.766+08:00"
+  },
+  {
+    "blind": "U053",
+    "step": 2,
+    "at": "2026-12-31T08:11:14.767+08:00",
+    "prompt_sha256": "7f830ca4edceb90f38253aab253c6e92892f9fb2d9bc731753e102371d9558de",
+    "attempts": [
+      {
+        "elapsed": 12.609,
+        "exit": 0,
+        "events": [
+          "thread.started",
+          "turn.started",
+          "item.completed.agent_message",
+          "turn.completed"
+        ],
+        "tools": 0,
+        "usage": {
+          "input_tokens": 8132,
+          "cached_input_tokens": 0,
+          "cache_write_input_tokens": 0,
+          "output_tokens": 68,
+          "reasoning_output_tokens": 0
+        }
+      }
+    ],
+    "finished": "2026-12-31T08:11:27.378+08:00"
+  },
+  {
+    "blind": "U054",
+    "step": 1,
+    "at": "2026-12-31T08:08:14.424+08:00",
+    "prompt_sha256": "75972b43d100fae29e65003955e6fa936bfd30c67608ba3bea44aa7123426522",
+    "attempts": [
+      {
+        "elapsed": 10.218,
+        "exit": 0,
+        "events": [
+          "thread.started",
+          "turn.started",
+          "item.completed.agent_message",
+          "turn.completed"
+        ],
+        "tools": 0,
+        "usage": {
+          "input_tokens": 8020,
+          "cached_input_tokens": 0,
+          "cache_write_input_tokens": 0,
+          "output_tokens": 50,
+          "reasoning_output_tokens": 0
+        }
+      }
+    ],
+    "finished": "2026-12-31T08:08:24.646+08:00"
+  },
+  {
+    "blind": "U054",
+    "step": 2,
+    "at": "2026-12-31T08:08:24.648+08:00",
+    "prompt_sha256": "c8c77f46ce7f637251be117c7d32f74c720036542c3dae7ce74c9f8de448ecf8",
+    "attempts": [
+      {
+        "elapsed": 11.98,
+        "exit": 0,
+        "events": [
+          "thread.started",
+          "turn.started",
+          "item.completed.agent_message",
+          "turn.completed"
+        ],
+        "tools": 0,
+        "usage": {
+          "input_tokens": 8127,
+          "cached_input_tokens": 0,
+          "cache_write_input_tokens": 0,
+          "output_tokens": 62,
+          "reasoning_output_tokens": 0
+        }
+      }
+    ],
+    "finished": "2026-12-31T08:08:36.630+08:00"
+  },
+  {
+    "blind": "U055",
+    "step": 1,
+    "at": "2026-12-31T08:07:36.513+08:00",
+    "prompt_sha256": "cd44853353d46fe7858975767fefe79e7eb1a110c6bdb849d193cb22e04a8155",
+    "attempts": [
+      {
+        "elapsed": 10.896,
+        "exit": 0,
+        "events": [
+          "thread.started",
+          "turn.started",
+          "item.completed.agent_message",
+          "turn.completed"
+        ],
+        "tools": 0,
+        "usage": {
+          "input_tokens": 8036,
+          "cached_input_tokens": 0,
+          "cache_write_input_tokens": 0,
+          "output_tokens": 48,
+          "reasoning_output_tokens": 0
+        }
+      }
+    ],
+    "finished": "2026-12-31T08:07:47.412+08:00"
+  },
+  {
+    "blind": "U056",
+    "step": 1,
+    "at": "2026-12-31T08:09:18.569+08:00",
+    "prompt_sha256": "21a4997cde5d7515fa11a61d66f4949c4db19638ddfd42c75c72d11b1c283039",
+    "attempts": [
+      {
+        "elapsed": 10.95,
+        "exit": 0,
+        "events": [
+          "thread.started",
+          "turn.started",
+          "item.completed.agent_message",
+          "turn.completed"
+        ],
+        "tools": 0,
+        "usage": {
+          "input_tokens": 8031,
+          "cached_input_tokens": 0,
+          "cache_write_input_tokens": 0,
+          "output_tokens": 48,
+          "reasoning_output_tokens": 0
+        }
+      }
+    ],
+    "finished": "2026-12-31T08:09:29.521+08:00"
+  },
+  {
+    "blind": "U056",
+    "step": 2,
+    "at": "2026-12-31T08:09:29.524+08:00",
+    "prompt_sha256": "db12d29720460c946466f989aba8b9414d66f08b31dbe97ba7679fb4b505e553",
+    "attempts": [
+      {
+        "elapsed": 10.919,
+        "exit": 0,
+        "events": [
+          "thread.started",
+          "turn.started",
+          "item.completed.agent_message",
+          "turn.completed"
+        ],
+        "tools": 0,
+        "usage": {
+          "input_tokens": 8137,
+          "cached_input_tokens": 6656,
+          "cache_write_input_tokens": 0,
+          "output_tokens": 63,
+          "reasoning_output_tokens": 0
+        }
+      }
+    ],
+    "finished": "2026-12-31T08:09:40.444+08:00"
+  },
+  {
+    "blind": "U057",
+    "step": 1,
+    "at": "2026-12-31T08:13:31.106+08:00",
+    "prompt_sha256": "a6ad48cc6b3420e4956f5a94c72fc8dcb7f3c500785ec1c7af34ca4109c05491",
+    "attempts": [
+      {
+        "elapsed": 15.501,
+        "exit": 0,
+        "events": [
+          "thread.started",
+          "turn.started",
+          "item.completed.agent_message",
+          "turn.completed"
+        ],
+        "tools": 0,
+        "usage": {
+          "input_tokens": 7967,
+          "cached_input_tokens": 0,
+          "cache_write_input_tokens": 0,
+          "output_tokens": 58,
+          "reasoning_output_tokens": 0
+        }
+      }
+    ],
+    "finished": "2026-12-31T08:13:46.610+08:00"
+  },
+  {
+    "blind": "U057",
+    "step": 2,
+    "at": "2026-12-31T08:13:46.611+08:00",
+    "prompt_sha256": "f8376a6a2259a747f54082ae3b06aa9c6e3225900647a39bd79040cfa20a88b3",
+    "attempts": [
+      {
+        "elapsed": 15.769,
+        "exit": 0,
+        "events": [
+          "thread.started",
+          "turn.started",
+          "item.completed.agent_message",
+          "turn.completed"
+        ],
+        "tools": 0,
+        "usage": {
+          "input_tokens": 8076,
+          "cached_input_tokens": 0,
+          "cache_write_input_tokens": 0,
+          "output_tokens": 63,
+          "reasoning_output_tokens": 0
+        }
+      }
+    ],
+    "finished": "2026-12-31T08:14:02.382+08:00"
+  },
+  {
+    "blind": "U058",
+    "step": 1,
+    "at": "2026-12-31T08:08:14.424+08:00",
+    "prompt_sha256": "ffecf849714b7cf50f86e4308e42ba9b232a702b09b2deee4d63415ae4207957",
+    "attempts": [
+      {
+        "elapsed": 11.767,
+        "exit": 0,
+        "events": [
+          "thread.started",
+          "turn.started",
+          "item.completed.agent_message",
+          "turn.completed"
+        ],
+        "tools": 0,
+        "usage": {
+          "input_tokens": 8446,
+          "cached_input_tokens": 0,
+          "cache_write_input_tokens": 0,
+          "output_tokens": 52,
+          "reasoning_output_tokens": 0
+        }
+      }
+    ],
+    "finished": "2026-12-31T08:08:26.195+08:00"
+  },
+  {
+    "blind": "U058",
+    "step": 2,
+    "at": "2026-12-31T08:08:26.197+08:00",
+    "prompt_sha256": "5a72f70e6ee54c59ffe2369063320cceedc5ac54599c932490af7054d50a6d1b",
+    "attempts": [
+      {
+        "elapsed": 11.684,
+        "exit": 0,
+        "events": [
+          "thread.started",
+          "turn.started",
+          "item.completed.agent_message",
+          "turn.completed"
+        ],
+        "tools": 0,
+        "usage": {
+          "input_tokens": 8553,
+          "cached_input_tokens": 0,
+          "cache_write_input_tokens": 0,
+          "output_tokens": 66,
+          "reasoning_output_tokens": 0
+        }
+      }
+    ],
+    "finished": "2026-12-31T08:08:37.884+08:00"
+  },
+  {
+    "blind": "U059",
+    "step": 1,
+    "at": "2026-12-31T08:11:01.127+08:00",
+    "prompt_sha256": "078f84c58fa89a3c6bbf1f87d1a191c1f481ba151a2e964674611e7774ae08a4",
+    "attempts": [
+      {
+        "elapsed": 13.512,
+        "exit": 0,
+        "events": [
+          "thread.started",
+          "turn.started",
+          "item.completed.agent_message",
+          "turn.completed"
+        ],
+        "tools": 0,
+        "usage": {
+          "input_tokens": 8563,
+          "cached_input_tokens": 6656,
+          "cache_write_input_tokens": 0,
+          "output_tokens": 59,
+          "reasoning_output_tokens": 0
+        }
+      }
+    ],
+    "finished": "2026-12-31T08:11:14.644+08:00"
+  },
+  {
+    "blind": "U059",
+    "step": 2,
+    "at": "2026-12-31T08:11:14.645+08:00",
+    "prompt_sha256": "d7843287124d200fea9e3ea60b53998a72e3d3a2ba9c67bcb105e45ce15639b2",
+    "attempts": [
+      {
+        "elapsed": 12.195,
+        "exit": 0,
+        "events": [
+          "thread.started",
+          "turn.started",
+          "item.completed.agent_message",
+          "turn.completed"
+        ],
+        "tools": 0,
+        "usage": {
+          "input_tokens": 8683,
+          "cached_input_tokens": 0,
+          "cache_write_input_tokens": 0,
+          "output_tokens": 70,
+          "reasoning_output_tokens": 0
+        }
+      }
+    ],
+    "finished": "2026-12-31T08:11:26.843+08:00"
+  },
+  {
+    "blind": "U060",
+    "step": 1,
+    "at": "2026-12-31T08:06:53.880+08:00",
+    "prompt_sha256": "10a43cd89a505aad0ca8bc00040bc38cb294512e7e19180c2d37707d1cd587da",
+    "attempts": [
+      {
+        "elapsed": 10.888,
+        "exit": 0,
+        "events": [
+          "thread.started",
+          "turn.started",
+          "item.completed.agent_message",
+          "turn.completed"
+        ],
+        "tools": 0,
+        "usage": {
+          "input_tokens": 8063,
+          "cached_input_tokens": 0,
+          "cache_write_input_tokens": 0,
+          "output_tokens": 63,
+          "reasoning_output_tokens": 0
+        }
+      }
+    ],
+    "finished": "2026-12-31T08:07:04.770+08:00"
+  },
+  {
+    "blind": "U060",
+    "step": 2,
+    "at": "2026-12-31T08:07:04.771+08:00",
+    "prompt_sha256": "7c7a7418da1aa890503903f3859ab74443fa6f4f391d2c4908b3e335e208be6f",
+    "attempts": [
+      {
+        "elapsed": 11.07,
+        "exit": 0,
+        "events": [
+          "thread.started",
+          "turn.started",
+          "item.completed.agent_message",
+          "turn.completed"
+        ],
+        "tools": 0,
+        "usage": {
+          "input_tokens": 8183,
+          "cached_input_tokens": 0,
+          "cache_write_input_tokens": 0,
+          "output_tokens": 62,
+          "reasoning_output_tokens": 0
+        }
+      }
+    ],
+    "finished": "2026-12-31T08:07:15.844+08:00"
+  },
+  {
+    "blind": "U061",
+    "step": 1,
+    "at": "2026-12-31T08:10:39.858+08:00",
+    "prompt_sha256": "b351f09cee5620710ee6976ee15071b53683f339d7f27ff44968b49b324f0a5c",
+    "attempts": [
+      {
+        "elapsed": 10.355,
+        "exit": 0,
+        "events": [
+          "thread.started",
+          "turn.started",
+          "item.completed.agent_message",
+          "turn.completed"
+        ],
+        "tools": 0,
+        "usage": {
+          "input_tokens": 8462,
+          "cached_input_tokens": 0,
+          "cache_write_input_tokens": 0,
+          "output_tokens": 46,
+          "reasoning_output_tokens": 0
+        }
+      }
+    ],
+    "finished": "2026-12-31T08:10:50.217+08:00"
+  },
+  {
+    "blind": "U061",
+    "step": 2,
+    "at": "2026-12-31T08:10:50.218+08:00",
+    "prompt_sha256": "8c3686d342e6faf35c27f4ff4697fa453ac741545a6cbde7652d2ccff19216d2",
+    "attempts": [
+      {
+        "elapsed": 10.239,
+        "exit": 0,
+        "events": [
+          "thread.started",
+          "turn.started",
+          "item.completed.agent_message",
+          "turn.completed"
+        ],
+        "tools": 0,
+        "usage": {
+          "input_tokens": 8572,
+          "cached_input_tokens": 0,
+          "cache_write_input_tokens": 0,
+          "output_tokens": 66,
+          "reasoning_output_tokens": 0
+        }
+      }
+    ],
+    "finished": "2026-12-31T08:11:00.459+08:00"
+  },
+  {
+    "blind": "U062",
+    "step": 1,
+    "at": "2026-12-31T08:12:38.837+08:00",
+    "prompt_sha256": "8b029180027056062762640ebec421ba22611abc66cf2a6e0f6e8a4466c8f028",
+    "attempts": [
+      {
+        "elapsed": 10.574,
+        "exit": 0,
+        "events": [
+          "thread.started",
+          "turn.started",
+          "item.completed.agent_message",
+          "turn.completed"
+        ],
+        "tools": 0,
+        "usage": {
+          "input_tokens": 7961,
+          "cached_input_tokens": 6656,
+          "cache_write_input_tokens": 0,
+          "output_tokens": 40,
+          "reasoning_output_tokens": 0
+        }
+      }
+    ],
+    "finished": "2026-12-31T08:12:49.414+08:00"
+  },
+  {
+    "blind": "U062",
+    "step": 2,
+    "at": "2026-12-31T08:12:49.416+08:00",
+    "prompt_sha256": "26896dc993cb13c3175112e5c306aeff3855f1d8b9e3cff653c093de3315eb4c",
+    "attempts": [
+      {
+        "elapsed": 23.972,
+        "exit": 0,
+        "events": [
+          "thread.started",
+          "turn.started",
+          "item.completed.agent_message",
+          "turn.completed"
+        ],
+        "tools": 0,
+        "usage": {
+          "input_tokens": 8068,
+          "cached_input_tokens": 0,
+          "cache_write_input_tokens": 0,
+          "output_tokens": 53,
+          "reasoning_output_tokens": 0
+        }
+      }
+    ],
+    "finished": "2026-12-31T08:13:13.391+08:00"
+  },
+  {
+    "blind": "U063",
+    "step": 1,
+    "at": "2026-12-31T08:10:17.278+08:00",
+    "prompt_sha256": "23fda0135a8bf08f06ed1c44284b28a31fad6035f75b2fc1eb74f904274856c8",
+    "attempts": [
+      {
+        "elapsed": 11.289,
+        "exit": 0,
+        "events": [
+          "thread.started",
+          "turn.started",
+          "item.completed.agent_message",
+          "turn.completed"
+        ],
+        "tools": 0,
+        "usage": {
+          "input_tokens": 8600,
+          "cached_input_tokens": 0,
+          "cache_write_input_tokens": 0,
+          "output_tokens": 92,
+          "reasoning_output_tokens": 26
+        }
+      }
+    ],
+    "finished": "2026-12-31T08:10:28.569+08:00"
+  },
+  {
+    "blind": "U063",
+    "step": 2,
+    "at": "2026-12-31T08:10:28.570+08:00",
+    "prompt_sha256": "be7714f0322dc6fa100f8fc92b3f95b03e815b26a3864a3cdec075ef7b81a3a7",
+    "attempts": [
+      {
+        "elapsed": 11.219,
+        "exit": 0,
+        "events": [
+          "thread.started",
+          "turn.started",
+          "item.completed.agent_message",
+          "turn.completed"
+        ],
+        "tools": 0,
+        "usage": {
+          "input_tokens": 8734,
+          "cached_input_tokens": 0,
+          "cache_write_input_tokens": 0,
+          "output_tokens": 65,
+          "reasoning_output_tokens": 0
+        }
+      }
+    ],
+    "finished": "2026-12-31T08:10:39.794+08:00"
+  },
+  {
+    "blind": "U064",
+    "step": 1,
+    "at": "2026-12-31T08:14:02.474+08:00",
+    "prompt_sha256": "ab73ed7b24e4d6f7fdb199e739a8e5ec423b03c0985a5cb3d7258ce8f7d456e3",
+    "attempts": [
+      {
+        "elapsed": 27.081,
+        "exit": 0,
+        "events": [
+          "thread.started",
+          "turn.started",
+          "item.completed.agent_message",
+          "turn.completed"
+        ],
+        "tools": 0,
+        "usage": {
+          "input_tokens": 8032,
+          "cached_input_tokens": 0,
+          "cache_write_input_tokens": 0,
+          "output_tokens": 62,
+          "reasoning_output_tokens": 0
+        }
+      }
+    ],
+    "finished": "2026-12-31T08:14:29.560+08:00"
+  },
+  {
+    "blind": "U065",
+    "step": 1,
+    "at": "2026-12-31T08:08:53.355+08:00",
+    "prompt_sha256": "a8afc6c3198220fcdd2837b104f2e3ae79ca8e734e6d78e944b3b207e453f150",
+    "attempts": [
+      {
+        "elapsed": 10.787,
+        "exit": 0,
+        "events": [
+          "thread.started",
+          "turn.started",
+          "item.completed.agent_message",
+          "turn.completed"
+        ],
+        "tools": 0,
+        "usage": {
+          "input_tokens": 8063,
+          "cached_input_tokens": 0,
+          "cache_write_input_tokens": 0,
+          "output_tokens": 60,
+          "reasoning_output_tokens": 0
+        }
+      }
+    ],
+    "finished": "2026-12-31T08:09:04.238+08:00"
+  },
+  {
+    "blind": "U065",
+    "step": 2,
+    "at": "2026-12-31T08:09:04.241+08:00",
+    "prompt_sha256": "d865daa109a48978c4bd1dfe7a46ba8e857cdb873e555f4841313c3d990fba2d",
+    "attempts": [
+      {
+        "elapsed": 14.266,
+        "exit": 0,
+        "events": [
+          "thread.started",
+          "turn.started",
+          "item.completed.agent_message",
+          "turn.completed"
+        ],
+        "tools": 0,
+        "usage": {
+          "input_tokens": 8194,
+          "cached_input_tokens": 0,
+          "cache_write_input_tokens": 0,
+          "output_tokens": 71,
+          "reasoning_output_tokens": 0
+        }
+      }
+    ],
+    "finished": "2026-12-31T08:09:18.510+08:00"
+  },
+  {
+    "blind": "U066",
+    "step": 1,
+    "at": "2026-12-31T08:07:47.665+08:00",
+    "prompt_sha256": "332c2b8637cab5fb19dc5c7f159bec699c7d219489e2a1076fc9d690d40b43e0",
+    "attempts": [
+      {
+        "elapsed": 14.859,
+        "exit": 0,
+        "events": [
+          "thread.started",
+          "turn.started",
+          "item.completed.agent_message",
+          "turn.completed"
+        ],
+        "tools": 0,
+        "usage": {
+          "input_tokens": 8512,
+          "cached_input_tokens": 0,
+          "cache_write_input_tokens": 0,
+          "output_tokens": 51,
+          "reasoning_output_tokens": 0
+        }
+      }
+    ],
+    "finished": "2026-12-31T08:08:02.527+08:00"
+  },
+  {
+    "blind": "U066",
+    "step": 2,
+    "at": "2026-12-31T08:08:02.529+08:00",
+    "prompt_sha256": "ea48f6a32792604f17c0e764c792ae7f7e4bdeb78e9b31bdf9d26eb575fb307c",
+    "attempts": [
+      {
+        "elapsed": 11.857,
+        "exit": 0,
+        "events": [
+          "thread.started",
+          "turn.started",
+          "item.completed.agent_message",
+          "turn.completed"
+        ],
+        "tools": 0,
+        "usage": {
+          "input_tokens": 8621,
+          "cached_input_tokens": 0,
+          "cache_write_input_tokens": 0,
+          "output_tokens": 53,
+          "reasoning_output_tokens": 0
+        }
+      }
+    ],
+    "finished": "2026-12-31T08:08:14.389+08:00"
+  },
+  {
+    "blind": "U067",
+    "step": 1,
+    "at": "2026-12-31T08:07:15.873+08:00",
+    "prompt_sha256": "fcd6aacd75f4fa15235dda7dddb3eb0262cc4c9e7bcc02b68558c37ce6d0f9d2",
+    "attempts": [
+      {
+        "elapsed": 11.052,
+        "exit": 0,
+        "events": [
+          "thread.started",
+          "turn.started",
+          "item.completed.agent_message",
+          "turn.completed"
+        ],
+        "tools": 0,
+        "usage": {
+          "input_tokens": 8526,
+          "cached_input_tokens": 0,
+          "cache_write_input_tokens": 0,
+          "output_tokens": 53,
+          "reasoning_output_tokens": 0
+        }
+      }
+    ],
+    "finished": "2026-12-31T08:07:26.929+08:00"
+  },
+  {
+    "blind": "U067",
+    "step": 2,
+    "at": "2026-12-31T08:07:26.931+08:00",
+    "prompt_sha256": "d58a3bc9b60d3a4353a981dd1a2413dd8398741cd6c8c032d36eaa2b929f9fea",
+    "attempts": [
+      {
+        "elapsed": 9.53,
+        "exit": 0,
+        "events": [
+          "thread.started",
+          "turn.started",
+          "item.completed.agent_message",
+          "turn.completed"
+        ],
+        "tools": 0,
+        "usage": {
+          "input_tokens": 8642,
+          "cached_input_tokens": 0,
+          "cache_write_input_tokens": 0,
+          "output_tokens": 57,
+          "reasoning_output_tokens": 0
+        }
+      }
+    ],
+    "finished": "2026-12-31T08:07:36.463+08:00"
+  },
+  {
+    "blind": "U068",
+    "step": 1,
+    "at": "2026-12-31T08:07:15.873+08:00",
+    "prompt_sha256": "b6472e58dcda4980d0438062760a77f8aeff7ae5182fe079fe6263bb4b8adf73",
+    "attempts": [
+      {
+        "elapsed": 10.739,
+        "exit": 0,
+        "events": [
+          "thread.started",
+          "turn.started",
+          "item.completed.agent_message",
+          "turn.completed"
+        ],
+        "tools": 0,
+        "usage": {
+          "input_tokens": 8468,
+          "cached_input_tokens": 0,
+          "cache_write_input_tokens": 0,
+          "output_tokens": 53,
+          "reasoning_output_tokens": 0
+        }
+      }
+    ],
+    "finished": "2026-12-31T08:07:26.615+08:00"
+  },
+  {
+    "blind": "U068",
+    "step": 2,
+    "at": "2026-12-31T08:07:26.617+08:00",
+    "prompt_sha256": "214da7d4bb565acdd86664af40aa0e4cc894a814488e6993e88e0832d9e4686b",
+    "attempts": [
+      {
+        "elapsed": 9.319,
+        "exit": 0,
+        "events": [
+          "thread.started",
+          "turn.started",
+          "item.completed.agent_message",
+          "turn.completed"
+        ],
+        "tools": 0,
+        "usage": {
+          "input_tokens": 8582,
+          "cached_input_tokens": 0,
+          "cache_write_input_tokens": 0,
+          "output_tokens": 54,
+          "reasoning_output_tokens": 0
+        }
+      }
+    ],
+    "finished": "2026-12-31T08:07:35.938+08:00"
+  },
+  {
+    "blind": "U069",
+    "step": 1,
+    "at": "2026-12-31T08:09:41.613+08:00",
+    "prompt_sha256": "c09f823a3ff7d9a9c63ef80a27f648430bf7825437ac3c017cb137ab11c29232",
+    "attempts": [
+      {
+        "elapsed": 12.078,
+        "exit": 0,
+        "events": [
+          "thread.started",
+          "turn.started",
+          "item.completed.agent_message",
+          "turn.completed"
+        ],
+        "tools": 0,
+        "usage": {
+          "input_tokens": 8003,
+          "cached_input_tokens": 0,
+          "cache_write_input_tokens": 0,
+          "output_tokens": 47,
+          "reasoning_output_tokens": 0
+        }
+      }
+    ],
+    "finished": "2026-12-31T08:09:53.694+08:00"
+  },
+  {
+    "blind": "U069",
+    "step": 2,
+    "at": "2026-12-31T08:09:53.695+08:00",
+    "prompt_sha256": "f15358f1891d66075047836e435961c334931d4c3450e4c54f413e08897fd3b5",
+    "attempts": [
+      {
+        "elapsed": 11.297,
+        "exit": 0,
+        "events": [
+          "thread.started",
+          "turn.started",
+          "item.completed.agent_message",
+          "turn.completed"
+        ],
+        "tools": 0,
+        "usage": {
+          "input_tokens": 8110,
+          "cached_input_tokens": 0,
+          "cache_write_input_tokens": 0,
+          "output_tokens": 55,
+          "reasoning_output_tokens": 0
+        }
+      }
+    ],
+    "finished": "2026-12-31T08:10:04.996+08:00"
+  },
+  {
+    "blind": "U070",
+    "step": 1,
+    "at": "2026-12-31T08:07:47.664+08:00",
+    "prompt_sha256": "02cf465ca14daec5a2a41f06715def0df8e340d5b115339b7cce2352c1e1611f",
+    "attempts": [
+      {
+        "elapsed": 11.06,
+        "exit": 0,
+        "events": [
+          "thread.started",
+          "turn.started",
+          "item.completed.agent_message",
+          "turn.completed"
+        ],
+        "tools": 0,
+        "usage": {
+          "input_tokens": 7962,
+          "cached_input_tokens": 0,
+          "cache_write_input_tokens": 0,
+          "output_tokens": 46,
+          "reasoning_output_tokens": 0
+        }
+      }
+    ],
+    "finished": "2026-12-31T08:07:58.727+08:00"
+  },
+  {
+    "blind": "U070",
+    "step": 2,
+    "at": "2026-12-31T08:07:58.728+08:00",
+    "prompt_sha256": "37919381d0fb32867b0c26488c258997750937a3cce8100bff8e2dfc79346755",
+    "attempts": [
+      {
+        "elapsed": 10.148,
+        "exit": 0,
+        "events": [
+          "thread.started",
+          "turn.started",
+          "item.completed.agent_message",
+          "turn.completed"
+        ],
+        "tools": 0,
+        "usage": {
+          "input_tokens": 8062,
+          "cached_input_tokens": 0,
+          "cache_write_input_tokens": 0,
+          "output_tokens": 55,
+          "reasoning_output_tokens": 0
+        }
+      }
+    ],
+    "finished": "2026-12-31T08:08:08.879+08:00"
+  },
+  {
+    "blind": "U071",
+    "step": 1,
+    "at": "2026-12-31T08:08:53.354+08:00",
+    "prompt_sha256": "257d918433650d256fb2eae2ad4d44c96833f3641a5076cd9aefdabf376e0314",
+    "attempts": [
+      {
+        "elapsed": 10.691,
+        "exit": 0,
+        "events": [
+          "thread.started",
+          "turn.started",
+          "item.completed.agent_message",
+          "turn.completed"
+        ],
+        "tools": 0,
+        "usage": {
+          "input_tokens": 7982,
+          "cached_input_tokens": 0,
+          "cache_write_input_tokens": 0,
+          "output_tokens": 60,
+          "reasoning_output_tokens": 0
+        }
+      }
+    ],
+    "finished": "2026-12-31T08:09:04.133+08:00"
+  },
+  {
+    "blind": "U071",
+    "step": 2,
+    "at": "2026-12-31T08:09:04.134+08:00",
+    "prompt_sha256": "09810a8decbbc665bff8844804b6173483a47483f8da1afe37968a88b5583e2b",
+    "attempts": [
+      {
+        "elapsed": 13.815,
+        "exit": 0,
+        "events": [
+          "thread.started",
+          "turn.started",
+          "item.completed.agent_message",
+          "turn.completed"
+        ],
+        "tools": 0,
+        "usage": {
+          "input_tokens": 8113,
+          "cached_input_tokens": 0,
+          "cache_write_input_tokens": 0,
+          "output_tokens": 71,
+          "reasoning_output_tokens": 0
+        }
+      }
+    ],
+    "finished": "2026-12-31T08:09:17.952+08:00"
+  },
+  {
+    "blind": "U072",
+    "step": 1,
+    "at": "2026-12-31T08:10:39.859+08:00",
+    "prompt_sha256": "ff35a5c08c95e449c1cefed44a571452c8994732c61b494151c412ae9ea28096",
+    "attempts": [
+      {
+        "elapsed": 11.452,
+        "exit": 0,
+        "events": [
+          "thread.started",
+          "turn.started",
+          "item.completed.agent_message",
+          "turn.completed"
+        ],
+        "tools": 0,
+        "usage": {
+          "input_tokens": 8522,
+          "cached_input_tokens": 0,
+          "cache_write_input_tokens": 0,
+          "output_tokens": 53,
+          "reasoning_output_tokens": 0
+        }
+      }
+    ],
+    "finished": "2026-12-31T08:10:51.314+08:00"
+  },
+  {
+    "blind": "U072",
+    "step": 2,
+    "at": "2026-12-31T08:10:51.317+08:00",
+    "prompt_sha256": "6bd88253898982a551a7f0e9ac2e108320b7be1a385d2130b8ed59e5a8f3dd89",
+    "attempts": [
+      {
+        "elapsed": 9.695,
+        "exit": 0,
+        "events": [
+          "thread.started",
+          "turn.started",
+          "item.completed.agent_message",
+          "turn.completed"
+        ],
+        "tools": 0,
+        "usage": {
+          "input_tokens": 8645,
+          "cached_input_tokens": 0,
+          "cache_write_input_tokens": 0,
+          "output_tokens": 59,
+          "reasoning_output_tokens": 0
+        }
+      }
+    ],
+    "finished": "2026-12-31T08:11:01.015+08:00"
+  },
+  {
+    "blind": "U073",
+    "step": 1,
+    "at": "2026-12-31T08:06:53.879+08:00",
+    "prompt_sha256": "cf3559a9db03a2714830635420be0f36dca2d256473b09af79d72b963101ec3b",
+    "attempts": [
+      {
+        "elapsed": 10.547,
+        "exit": 0,
+        "events": [
+          "thread.started",
+          "turn.started",
+          "item.completed.agent_message",
+          "turn.completed"
+        ],
+        "tools": 0,
+        "usage": {
+          "input_tokens": 8481,
+          "cached_input_tokens": 0,
+          "cache_write_input_tokens": 0,
+          "output_tokens": 63,
+          "reasoning_output_tokens": 0
+        }
+      }
+    ],
+    "finished": "2026-12-31T08:07:04.428+08:00"
+  },
+  {
+    "blind": "U073",
+    "step": 2,
+    "at": "2026-12-31T08:07:04.429+08:00",
+    "prompt_sha256": "77b16a476d90f5b53e8acc0b083c2a215c51208ce61ae956b7f679dbef7bca06",
+    "attempts": [
+      {
+        "elapsed": 10.691,
+        "exit": 0,
+        "events": [
+          "thread.started",
+          "turn.started",
+          "item.completed.agent_message",
+          "turn.completed"
+        ],
+        "tools": 0,
+        "usage": {
+          "input_tokens": 8605,
+          "cached_input_tokens": 0,
+          "cache_write_input_tokens": 0,
+          "output_tokens": 54,
+          "reasoning_output_tokens": 0
+        }
+      }
+    ],
+    "finished": "2026-12-31T08:07:15.122+08:00"
+  },
+  {
+    "blind": "U074",
+    "step": 1,
+    "at": "2026-12-31T08:11:55.646+08:00",
+    "prompt_sha256": "619b5022872c0366d2bfe12e7d8f65eaaf4a3c52af952c52cbdf4687c08f1bce",
+    "attempts": [
+      {
+        "elapsed": 10.499,
+        "exit": 0,
+        "events": [
+          "thread.started",
+          "turn.started",
+          "item.completed.agent_message",
+          "turn.completed"
+        ],
+        "tools": 0,
+        "usage": {
+          "input_tokens": 8541,
+          "cached_input_tokens": 0,
+          "cache_write_input_tokens": 0,
+          "output_tokens": 45,
+          "reasoning_output_tokens": 0
+        }
+      }
+    ],
+    "finished": "2026-12-31T08:12:06.149+08:00"
+  },
+  {
+    "blind": "U074",
+    "step": 2,
+    "at": "2026-12-31T08:12:06.151+08:00",
+    "prompt_sha256": "10bc5dabf16241d920bf859600de33023e120106110d17b9ccffa3c597eb4f6e",
+    "attempts": [
+      {
+        "elapsed": 10.552,
+        "exit": 0,
+        "events": [
+          "thread.started",
+          "turn.started",
+          "item.completed.agent_message",
+          "turn.completed"
+        ],
+        "tools": 0,
+        "usage": {
+          "input_tokens": 8661,
+          "cached_input_tokens": 0,
+          "cache_write_input_tokens": 0,
+          "output_tokens": 62,
+          "reasoning_output_tokens": 0
+        }
+      }
+    ],
+    "finished": "2026-12-31T08:12:16.704+08:00"
+  },
+  {
+    "blind": "U075",
+    "step": 1,
+    "at": "2026-12-31T08:14:30.105+08:00",
+    "prompt_sha256": "8642de813cb4a335cb7aaabe2dcbe38ef215f71876e19264d0a769f080092377",
+    "attempts": [
+      {
+        "elapsed": 16.736,
+        "exit": 0,
+        "events": [
+          "thread.started",
+          "turn.started",
+          "item.completed.agent_message",
+          "turn.completed"
+        ],
+        "tools": 0,
+        "usage": {
+          "input_tokens": 8047,
+          "cached_input_tokens": 0,
+          "cache_write_input_tokens": 0,
+          "output_tokens": 46,
+          "reasoning_output_tokens": 0
+        }
+      }
+    ],
+    "finished": "2026-12-31T08:14:46.845+08:00"
+  },
+  {
+    "blind": "U075",
+    "step": 2,
+    "at": "2026-12-31T08:14:46.847+08:00",
+    "prompt_sha256": "5e9c660efd6b23167418325d3530e8389953b398ceadc7cf99958fe61eeff3d6",
+    "attempts": [
+      {
+        "elapsed": 23.611,
+        "exit": 0,
+        "events": [
+          "thread.started",
+          "turn.started",
+          "item.completed.agent_message",
+          "turn.completed"
+        ],
+        "tools": 0,
+        "usage": {
+          "input_tokens": 8153,
+          "cached_input_tokens": 0,
+          "cache_write_input_tokens": 0,
+          "output_tokens": 56,
+          "reasoning_output_tokens": 0
+        }
+      }
+    ],
+    "finished": "2026-12-31T08:15:10.462+08:00"
+  },
+  {
+    "blind": "U076",
+    "step": 1,
+    "at": "2026-12-31T08:11:55.645+08:00",
+    "prompt_sha256": "482d2c1d24e76831ea83162419c2d3023c46a891e285794a5341cabdbb2b2c95",
+    "attempts": [
+      {
+        "elapsed": 9.51,
+        "exit": 0,
+        "events": [
+          "thread.started",
+          "turn.started",
+          "item.completed.agent_message",
+          "turn.completed"
+        ],
+        "tools": 0,
+        "usage": {
+          "input_tokens": 7991,
+          "cached_input_tokens": 0,
+          "cache_write_input_tokens": 0,
+          "output_tokens": 38,
+          "reasoning_output_tokens": 0
+        }
+      }
+    ],
+    "finished": "2026-12-31T08:12:05.158+08:00"
+  },
+  {
+    "blind": "U076",
+    "step": 2,
+    "at": "2026-12-31T08:12:05.159+08:00",
+    "prompt_sha256": "40f61c77313e34715b8975a4f90bc23efb4a44cb68f39aa8915b18290843c9b9",
+    "attempts": [
+      {
+        "elapsed": 10.936,
+        "exit": 0,
+        "events": [
+          "thread.started",
+          "turn.started",
+          "item.completed.agent_message",
+          "turn.completed"
+        ],
+        "tools": 0,
+        "usage": {
+          "input_tokens": 8106,
+          "cached_input_tokens": 0,
+          "cache_write_input_tokens": 0,
+          "output_tokens": 59,
+          "reasoning_output_tokens": 0
+        }
+      }
+    ],
+    "finished": "2026-12-31T08:12:16.097+08:00"
+  },
+  {
+    "blind": "U077",
+    "step": 1,
+    "at": "2026-12-31T08:11:01.127+08:00",
+    "prompt_sha256": "9c748e89397f5a7bfcaccdb22fbafa4d825117c66158c166c50fab52e7b317ef",
+    "attempts": [
+      {
+        "elapsed": 12.843,
+        "exit": 0,
+        "events": [
+          "thread.started",
+          "turn.started",
+          "item.completed.agent_message",
+          "turn.completed"
+        ],
+        "tools": 0,
+        "usage": {
+          "input_tokens": 8071,
+          "cached_input_tokens": 0,
+          "cache_write_input_tokens": 0,
+          "output_tokens": 63,
+          "reasoning_output_tokens": 0
+        }
+      }
+    ],
+    "finished": "2026-12-31T08:11:13.974+08:00"
+  },
+  {
+    "blind": "U077",
+    "step": 2,
+    "at": "2026-12-31T08:11:13.975+08:00",
+    "prompt_sha256": "488b5cfa3075244dcdfc742d6ed37bf9788911553dac2805b5c3c3f60f6d2cdb",
+    "attempts": [
+      {
+        "elapsed": 11.818,
+        "exit": 0,
+        "events": [
+          "thread.started",
+          "turn.started",
+          "item.completed.agent_message",
+          "turn.completed"
+        ],
+        "tools": 0,
+        "usage": {
+          "input_tokens": 8199,
+          "cached_input_tokens": 6656,
+          "cache_write_input_tokens": 0,
+          "output_tokens": 64,
+          "reasoning_output_tokens": 0
+        }
+      }
+    ],
+    "finished": "2026-12-31T08:11:25.795+08:00"
+  },
+  {
+    "blind": "U078",
+    "step": 1,
+    "at": "2026-12-31T08:11:55.646+08:00",
+    "prompt_sha256": "10ca3e327b870a417db29964214708bc763664c55428719a96edb1e583d6d9d8",
+    "attempts": [
+      {
+        "elapsed": 9.725,
+        "exit": 0,
+        "events": [
+          "thread.started",
+          "turn.started",
+          "item.completed.agent_message",
+          "turn.completed"
+        ],
+        "tools": 0,
+        "usage": {
+          "input_tokens": 8481,
+          "cached_input_tokens": 0,
+          "cache_write_input_tokens": 0,
+          "output_tokens": 45,
+          "reasoning_output_tokens": 0
+        }
+      }
+    ],
+    "finished": "2026-12-31T08:12:05.374+08:00"
+  },
+  {
+    "blind": "U078",
+    "step": 2,
+    "at": "2026-12-31T08:12:05.376+08:00",
+    "prompt_sha256": "b9419cc7926ff3ad72c35be08af9655f91754c3e3ecb6cc729f557342c4c1f4b",
+    "attempts": [
+      {
+        "elapsed": 10.991,
+        "exit": 0,
+        "events": [
+          "thread.started",
+          "turn.started",
+          "item.completed.agent_message",
+          "turn.completed"
+        ],
+        "tools": 0,
+        "usage": {
+          "input_tokens": 8603,
+          "cached_input_tokens": 6656,
+          "cache_write_input_tokens": 0,
+          "output_tokens": 61,
+          "reasoning_output_tokens": 0
+        }
+      }
+    ],
+    "finished": "2026-12-31T08:12:16.370+08:00"
+  },
+  {
+    "blind": "U079",
+    "step": 1,
+    "at": "2026-12-31T08:08:37.912+08:00",
+    "prompt_sha256": "4f087107bc9a0033395d3b5226f9640927297694214e0030a5ac5d43805fe22d",
+    "attempts": [
+      {
+        "elapsed": 13.119,
+        "exit": 0,
+        "events": [
+          "thread.started",
+          "turn.started",
+          "item.completed.agent_message",
+          "turn.completed"
+        ],
+        "tools": 0,
+        "usage": {
+          "input_tokens": 7947,
+          "cached_input_tokens": 0,
+          "cache_write_input_tokens": 0,
+          "output_tokens": 47,
+          "reasoning_output_tokens": 0
+        }
+      }
+    ],
+    "finished": "2026-12-31T08:08:51.035+08:00"
+  },
+  {
+    "blind": "U080",
+    "step": 1,
+    "at": "2026-12-31T08:12:38.838+08:00",
+    "prompt_sha256": "8e468de03a2508bd29f14d330ebe6ac91becea141f120a63511ff621a3d3e703",
+    "attempts": [
+      {
+        "elapsed": 11.302,
+        "exit": 0,
+        "events": [
+          "thread.started",
+          "turn.started",
+          "item.completed.agent_message",
+          "turn.completed"
+        ],
+        "tools": 0,
+        "usage": {
+          "input_tokens": 8521,
+          "cached_input_tokens": 6656,
+          "cache_write_input_tokens": 0,
+          "output_tokens": 40,
+          "reasoning_output_tokens": 0
+        }
+      }
+    ],
+    "finished": "2026-12-31T08:12:50.145+08:00"
+  },
+  {
+    "blind": "U080",
+    "step": 2,
+    "at": "2026-12-31T08:12:50.146+08:00",
+    "prompt_sha256": "10a9b6beb1f603d1a33a4d88e1fa6f48548a12e56786d6c26bcf194e87fccf5c",
+    "attempts": [
+      {
+        "elapsed": 21.65,
+        "exit": 0,
+        "events": [
+          "thread.started",
+          "turn.started",
+          "item.completed.agent_message",
+          "turn.completed"
+        ],
+        "tools": 0,
+        "usage": {
+          "input_tokens": 8622,
+          "cached_input_tokens": 0,
+          "cache_write_input_tokens": 0,
+          "output_tokens": 53,
+          "reasoning_output_tokens": 0
+        }
+      }
+    ],
+    "finished": "2026-12-31T08:13:11.799+08:00"
+  }
+]
