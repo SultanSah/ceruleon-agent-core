@@ -1,0 +1,13 @@
+{
+  "at": "2026-12-31T05:31:29.022+08:00",
+  "sha256": {
+    "evaluate.py": "25eef0e61cba6a25c3bfb6ddbbcfecf48f7865ce14e1ce972c62e3b7a2d6b626",
+    "study/cases.json": "d94e62e64bb4f039979e6cc003e64887259cc22452efedb854c24cfb295f559a",
+    "study/keys.json": "c3e89a8ac441f9f927e9b5c9b5e24f73ee3050735c3e6ec3e10d164bc290271a",
+    "study/cards.json": "57fc075e004d7169bc8fec2f5187a87dbb0aa3718819e9480d569bc7a159b870",
+    "study/plan.json": "afa264cdfe92b6fcec5b0445b49e802c62f557b4c70a7a32172d10f5a5035912",
+    "protocol/core.md": "293fa8eaf91cf7775c39d653fedc5255b45098f4ef7160a5b2fb8b7316d4c142",
+    "study/PREREG.md": "d76d52d0ca46624a01b59b4f00ac0c40a0f8fb7a403632873abb96308629821f"
+  },
+  "allocation": "b12cba69f0cf14cfd4df01632b61f88272362a102636b9e06ba1195d53bcbe7d"
+}

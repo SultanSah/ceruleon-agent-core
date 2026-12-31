@@ -1,0 +1,42 @@
+{
+  "schema": "ceruleon-decision/0.1",
+  "id": "demo-cut-01",
+  "revision": 1,
+  "classification": "illustration",
+  "question": "是否推广新的剪辑模板？",
+  "options": [
+    "同一栏目先试两批",
+    "继续既有剪辑流程"
+  ],
+  "principle": {
+    "rule": "在质量守住的条件下优先降低总工时。",
+    "scope": "同规格、同难度的栏目短片",
+    "basis": "试点交付约定中明确要求逐条验收。",
+    "exception": "特殊视觉效果单独比较。",
+    "authority": "project"
+  },
+  "goal": {
+    "metric": "单条平均总工时",
+    "unit": "人分钟",
+    "protocol": "同栏目同难度按整批工时除以通过验收的条数，包含返工。",
+    "guard": "整批版权和字幕核对均通过，首轮验收率不低于对照。",
+    "window": "每批交付后满七天",
+    "minimum": 10,
+    "direction": "lower",
+    "baseline": 45,
+    "target": 40,
+    "stop": "任一版权或字幕核对不通过就暂停，样本不足不扩大。"
+  },
+  "prediction": {
+    "assumption": "粗剪节省的时间不会转移到校色与返工。",
+    "refutes": "增加的复核与返工抵消节省的时间。",
+    "trial": "按难度配对，除模板外保持人员和交付标准一致，分两批独立复验。"
+  },
+  "evidence": [],
+  "decision": {
+    "action": "观察",
+    "reason": "示例尚无实测，不能作出推广判断。",
+    "next": "对照同类影片的完整交付记录。",
+    "check_on": null
+  }
+}

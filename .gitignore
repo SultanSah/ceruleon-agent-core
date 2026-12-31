@@ -1,0 +1,15 @@
+__pycache__/
+*.py[cod]
+.env*
+*.log
+*.sqlite*
+*.db
+*.pem
+*.key
+auth.json
+.codex/
+.agents/
+runs/
+private/
+.DS_Store
+Thumbs.db

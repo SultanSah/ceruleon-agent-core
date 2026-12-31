@@ -1,0 +1,30 @@
+{
+  "study": "CAC-E01",
+  "version": "1.0",
+  "model": "gpt-6.3-astra",
+  "effort": "low",
+  "cli": "0.180.0",
+  "seed": 271223,
+  "parallel": 4,
+  "timeout_seconds": 120,
+  "infra_retries": 1,
+  "arms": {
+    "A": [],
+    "B": [
+      "core"
+    ],
+    "C": [
+      "domain"
+    ],
+    "D": [
+      "core",
+      "domain"
+    ]
+  },
+  "primary": "both_exact",
+  "technical_failures": "zero; separate complete-pair sensitivity",
+  "limit": "one answer per phase; one extra request only on no-completion transport failure; no paid add-on; stop on usage limits, tool action or data contamination",
+  "unit": "case",
+  "budget": "20 cases x 4 independent arms, 5 one-turn and 15 two-turn tasks per arm; 140 planned inference calls",
+  "domain_policy": "One original distilled professional reference card, keyed by domain, same card in C and D only. No retrieval during inference."
+}
