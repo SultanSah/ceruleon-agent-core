@@ -6,6 +6,14 @@
 
 [决策协议](protocol/core.md) · [理论与边界](docs/theory.md) · [实验设计](study/PREREG.md) · [研究报告](REPORT.md) · [参与研究](CONTRIBUTING.md)
 
+## 独立工作台 v0.2.0
+
+使用 Python 3.10 及以上版本，在仓库根目录运行 `python -B -X utf8 studio/server.py --open`，或在 Windows 双击[启动文件](启动AgentCore.cmd)。工作台独立运行，数据库保留在本机用户目录。首次可从样片演练进入，按顺序确认原则、锁定验收标准、记录最小试验，并用五题留出集复核。
+
+[工作台手册](工作台手册.md) · [应用源码](studio/) · [应用测试](studio/test_studio.py)
+
+工作台与下方 CAC-E01 分开版本化。新增交互不改变首轮研究协议、题目和评测结果。
+
 ## 首轮结果
 
 20 个情境，80 份答卷。无技能库的 B 组通过 20/20，基线 A 组为 19/20。唯一差异来自一处有歧义的初答。移除该题后四组都为 19/19。B 的总令牌增加 6.08%。协议能独立运行，判断质量的稳定增益仍待验证。
@@ -51,3 +59,9 @@ CAC-E01 使用五个领域的 20 个合成情境。A 直接作答，B 添加协�
 [提交反例](https://github.com/SultanSah/ceruleon-agent-core/issues/new/choose) · [复算、换宿主或设计新题](CONTRIBUTING.md) · [MIT 许可](LICENSE)
 
 **English** · A standalone decision protocol and a paired 2×2 pilot. Does a short decision protocol help a model respond appropriately to new evidence without a skill library? We welcome replications, counterexamples and null results. The original stimuli are in Chinese. Translations constitute a new experimental condition.
+
+## Ceruleon Agent Core 联合实验室（CAC-Lab）
+
+蔚蓝量子星投资控股集团与深圳浑沌数字化实验室科技有限公司（CDL）共同发起 Ceruleon Agent Core 联合实验室（CAC-Lab），联合推进本项目。
+
+CDL 是蔚蓝量子星投资控股集团的控股子公司，也是集团旗下的新型研发机构。
